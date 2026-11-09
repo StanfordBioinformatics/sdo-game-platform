@@ -1,0 +1,4 @@
+/* Small local-only utility; the game itself uses the original stylesheet. */
+.sdo-local-tools{position:fixed;bottom:8px;left:8px;z-index:99999;font:13px/1.4 system-ui,sans-serif;max-width:290px;color:#172554;background:#fff;border:1px solid #94a3b8;border-radius:10px;box-shadow:0 2px 10px #0002}
+.sdo-local-tools summary{cursor:pointer;padding:7px 10px}.sdo-local-tools>div{padding:0 12px 12px}.sdo-local-tools p{margin:4px 0 10px}.sdo-local-tools button,.sdo-local-tools a{display:block;margin-top:6px;padding:7px 10px;border:1px solid #94a3b8;border-radius:6px;background:#f8fafc;color:#172554;text-decoration:none;font:inherit;cursor:pointer}.sdo-local-tools:has(~.surveyOverlay.isOpen){z-index:1000}
+@media(max-width:600px){.sdo-local-tools{font-size:12px;bottom:4px;left:4px;max-width:250px}}

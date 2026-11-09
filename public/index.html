@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <title>SDO Game Platform — Original Story 1 (Local)</title>
+
+
+
+
+
+
+
+
+
+
+
+  <!-- omics-vazirmatn-v1 -->
+
+
+  <!-- /omics-vazirmatn-v1 -->
+
+
+
+<link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="local/local.css"></head>
+<body>
+
+  <div class="wrap frontierWrap">
+    <section id="storySelect" class="screen"></section>
+
+    <section id="select" class="screen frontierMenuScreen">
+      <div class="frontierMenuShell">
+        <div class="menuIntroSplash" id="menuIntroSplash" aria-hidden="true">
+          <div class="menuIntroVisual">
+            <img src="assets/menu/landing_intro_bg.png" alt="SDO Mystery Campus frontier intro background">
+          </div>
+          <div class="menuIntroCopy menuIntroSponsor">
+            <div class="menuIntroEyebrow">Presented by</div>
+            <img class="menuIntroLogo" src="assets/menu/stanford_data_ocean.png" alt="Stanford Data Ocean logo">
+          </div>
+        </div>
+        <div class="frontierMenuInner">
+          <div class="pathLogoLockup">
+
+            <div class="menuPill">Stanford Data Ocean learning game</div>
+            <h1 class="pathTitle">Mystery Campus</h1>
+            <p class="pathSubtitle">Every scientific discovery starts with a mystery.</p>
+          </div>
+
+          <div class="stepBanner"><span>Step 1: Choose a game</span></div>
+          <div class="storyRailShell" aria-label="Available games carousel">
+            <button class="storyRailBtn storyRailPrev" id="storyRailPrev" type="button" aria-label="Scroll games left">‹</button>
+            <div id="storyCards" class="storyCards frontierStoryCards"></div>
+            <button class="storyRailBtn storyRailNext" id="storyRailNext" type="button" aria-label="Scroll games right">›</button>
+          </div>
+
+          <section id="storyFeature" class="storyFeaturePoster" aria-live="polite"></section>
+
+          <div class="stepBanner stepBannerHero"><span>Step 2: Choose an available hero</span></div>
+          <div id="rosterCards" class="rosterCards frontierRoster"></div>
+
+          <div class="menuBottomBar">
+            <button class="btn silver menuEdgeBtn" id="menuBack">← Back</button>
+            <div class="menuActionStack">
+              <div class="menuSelectionSummary" id="menuSelectionSummary">Choose a game and an available hero to begin.</div>
+              <button class="btn primary frontierStartBtn" id="start">Start Story</button>
+            </div>
+            <div class="menuUtilityGroup" aria-label="Menu utilities">
+              <button class="btn silver menuEdgeBtn menuMuteBtn" id="menuMuteToggle" type="button" aria-label="Mute background music" aria-pressed="false">♪ Music</button>
+              <button class="btn silver menuEdgeBtn" id="menuHowToPlay" type="button">? How to Play</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menuMirror" aria-hidden="true">
+        <span id="currentStoryLabel"></span>
+        <span id="heroFocusPill"></span>
+        <h2 id="heroName"></h2>
+        <div id="heroRole"></div>
+        <img id="heroPortrait" alt="">
+        <div id="heroDesc"></div>
+        <div id="heroHighlights"></div>
+        <div id="heroAchievements"></div>
+        <div id="heroStats"></div>
+      </div>
+      <button id="prev" type="button" hidden></button>
+      <button id="next" type="button" hidden></button>
+      <button id="changeStory" type="button" hidden></button>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="hud">
+        <div class="box"><span class="label">Detective</span><span class="value" id="hudHero"></span></div>
+        <div class="box"><span class="label">Location</span><span class="value" id="hudBuilding"></span></div>
+        <div class="box"><span class="label">Evidence</span><span class="value" id="hudTokens"></span></div>
+        <div class="box"><span class="label">Objective</span><span class="value" id="hudObjective"></span></div>
+        <div class="box hudSolvedBox"><span class="label">Solved</span><span class="value" id="hudMystery"></span></div>
+      </div>
+      <div class="gameGrid storyDashboard">
+        <div class="panel gameShell">
+          <canvas id="canvas" width="1280" height="720"></canvas>
+          <div id="orientationPrompt" class="orientationPrompt" role="status" aria-live="polite">↔ Rotate phone for best play</div>
+          <button id="gameFocusToggle" class="gameFocusToggle" type="button" aria-label="Enter focus mode" aria-pressed="false" title="Focus mode">
+            <span class="gameFocusIcon" aria-hidden="true">⛶</span>
+            <span class="gameFocusLabel">Focus mode</span>
+          </button>
+        </div>
+        <aside class="side storySidePanel">
+          <h2 id="buildingTitle"></h2>
+          <p id="buildingText"></p>
+          <div class="feedback" id="feedback"></div>
+          <div class="objectiveCard" id="objectiveCard"><div class="small">Current objective</div><div class="name">Start the case</div><div class="desc">Move right through the route, talk to teachers, inspect clues, and complete each lesson checkpoint.</div></div>
+          <div class="nearbyCard" id="nearbyCard"><div class="small">Nearby</div><div class="name">Nothing yet</div><div class="desc">Move right to find your first teacher, clue, or gate.</div></div>
+          <div class="miniPanel controlsMiniPanel">
+            <div class="miniTitle">How to play</div>
+            <ul class="controlsGuideList">
+              <li class="controlGuideLine controlMoveRow">
+                <span class="controlGuideLabel">Move</span>
+                <span class="keyCluster arrowKeyCluster" aria-label="Arrow keys">
+                  <span></span><span class="kbd keyIconCap">↑</span><span></span>
+                  <span class="kbd keyIconCap">←</span><span class="kbd keyIconCap">↓</span><span class="kbd keyIconCap">→</span>
+                </span>
+                <span class="controlOr">or</span>
+                <span class="keyCluster wasdKeyCluster" aria-label="W A S D keys">
+                  <span></span><span class="kbd keyIconCap">W</span><span></span>
+                  <span class="kbd keyIconCap">A</span><span class="kbd keyIconCap">S</span><span class="kbd keyIconCap">D</span>
+                </span>
+              </li>
+              <li class="controlActionLine"><span class="controlGuideLabel">Talk</span><span>Stand close, then press <span class="kbd actionKeyCap">E</span>.</span></li>
+              <li class="controlHelpLine"><span class="controlGuideLabel">Stuck?</span><span class="controlTip">Press <span class="kbd actionKeyCap">↓</span> or <span class="kbd actionKeyCap">S</span> to step back.</span></li>
+            </ul>
+          </div>
+          <details class="mobileUtilityMenu" id="mobileUtilityMenu" hidden>
+            <summary>Menu / Journal</summary>
+            <div class="mobileUtilityTray" id="mobileUtilityTray"></div>
+          </details>
+          <div class="btnRow">
+            <button class="btn green" id="talk">Interact</button>
+            <button class="btn purple" id="journal">Story Journal</button>
+            <button class="btn primary" id="caseFileBtn" style="display:none">Tomas Case File</button>
+            <button class="btn orange" id="mapBtn">Restart Story</button>
+            <button class="btn primary" id="roomPuzzle">Story Hint</button>
+          </div>
+          <div class="sideUtilityRow" aria-label="Game and audio controls">
+            <button class="btn menuBlue choosePathWide" id="selectMenuBtn"><span class="choosePathIcon">👥</span><span><b>Select Game/Hero</b><small>Change path or hero</small></span></button>
+            <div id="musicControls" class="musicControls sideMusicControls" aria-label="Music controls">
+              <button id="musicToggle" class="musicToggle" type="button" aria-label="Toggle background music">♪ Music</button>
+              <label class="musicVolumeWrap" for="musicVolume">
+                <span id="musicVolumeLabel">25%</span>
+                <input id="musicVolume" class="musicVolume" type="range" min="0" max="100" value="25" aria-label="Background music volume">
+              </label>
+            </div>
+          </div>
+        </aside>
+
+      <div id="mobileControls" class="mobileControls" aria-label="Touch controls">
+        <div class="mobileDpad" aria-label="Movement controls">
+          <button type="button" class="mobileBtn mobileUp" data-key="w" aria-label="Move up">▲</button>
+          <button type="button" class="mobileBtn mobileLeft" data-key="a" aria-label="Move left">◀</button>
+          <button type="button" class="mobileBtn mobileDown" data-key="s" aria-label="Move down">▼</button>
+          <button type="button" class="mobileBtn mobileRight" data-key="d" aria-label="Move right">▶</button>
+        </div>
+        <button type="button" class="mobileInteract" data-action="interact" aria-label="Interact"><span class="mobileInteractLabel">Interact</span><span class="mobileInteractKey">E</span></button>
+      </div>
+        <div class="storyBottomDesk">
+          <div class="lessonProgressPanel">
+            <div class="deskTitle">Lesson progress</div>
+            <div class="deskSub" id="lessonProgressSummary">0 lessons completed</div>
+            <div id="progress" class="progress"></div>
+          </div>
+          <div class="rewardPanel">
+            <div class="deskTitle">Reward</div>
+            <div class="deskSub">Complete all lessons and the post-survey. Results stay in this browser.</div>
+            <div class="rewardIcon">🏆</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="win" class="screen">
+      <div class="panel">
+        <h2>🏆 Story Complete</h2>
+        <p>You completed the Story 1 training route. You can review the lessons, return to the path menu, or start a new local session using Local save.</p>
+        <div id="winGrid" class="winGrid"></div>
+        <div class="btnRow"><button class="btn primary" onclick="window.returnToPathSelect()">Choose Path</button></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="modalBox">
+      <button id="modalCloseX" class="modalCloseX" type="button" onclick="window.closeModal()" aria-label="Close modal">×</button>
+      <div class="modalGrid">
+        <div id="modalAvatar" class="avatarPane"></div>
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalBody"></p>
+          <div id="modalContent"></div>
+          <div id="modalActions" class="btnRow"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="travelCard" class="travelCard"><div class="travelInner"><div class="icon">🚪</div><div class="title" id="travelTitle">Entering...</div><div class="sub" id="travelSub">Follow the clue.</div></div></div>
+  <audio id="bgMusic" src="assets/audio/dust_and_tumbleweeds.mp3" preload="auto" loop playsinline></audio>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="local/english.js"></script>
+<script src="content/manifest.js"></script>
+<script src="content/content-loader.js"></script>
+<script src="content/surveys/story1.js"></script>
+<script src="local/state.js"></script>
+<script src="local/runtime.js"></script>
+<script src="app/engine/surveyClient.js"></script>
+<script src="app/engine/game.js"></script>
+<script src="app/engine/miniCheckAnswersStandalone.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Optional cloud hosting — separate from local use</title><style>body{font:17px/1.65 system-ui,sans-serif;max-width:940px;padding:28px;margin:auto;color:#172554;background:#fff}nav{font-size:13px;display:flex;flex-wrap:wrap;gap:12px;border-bottom:1px solid #cbd5e1;padding-bottom:18px}a{color:#1d4ed8}h1{line-height:1.2}pre{background:#f1f5f9;padding:16px;overflow:auto}code{font-size:14px}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #cbd5e1}p{max-width:85ch}</style><nav><a href="index.html">SDO Game Platform</a> <a href="quick-start.html">Quick start</a> <a href="learner-guide.html">Learner guide</a> <a href="architecture.html">Architecture and source boundaries</a> <a href="authoring.html">Editing lessons, quizzes and stories</a> <a href="assets.html">Images, sprites and music</a> <a href="storage.html">Surveys and local saving</a> <a href="security.html">Privacy and security boundaries</a> <a href="cloud-hosting.html">Optional cloud hosting</a> <a href="reviewer-guide.html">Reviewer and tester checklist</a> <a href="paper-alignment.html">Paper and editor notes</a> <a href="publication.html">Private repository and public release</a> <a href="testing.html">Testing and known limits</a></nav><main><h1>Optional cloud hosting — separate from local use</h1>
+<h2>Local first</h2>
+<p>The default <code>npm start</code> uses only your computer. You do not need GCP, AWS, Azure, a database or an API key. A copy of the built folder is sufficient for another tester with Node.js to run locally.</p>
+<h2>Hosting does not mean collecting answers</h2>
+<p>This is a static browser game plus a read-only file server. On a cloud host the media comes from your selected hosting origin, but progress and responses still stay in each browser. There is no central instructor dashboard or cross-device sync. A browser-local game can be hosted without adding Firestore.</p>
+<h2>Configurable server</h2>
+<p>Environment settings are explicit:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PORT</code></td>
+<td><code>4175</code></td>
+<td>Port to listen on</td>
+</tr>
+<tr>
+<td><code>SDO_HOST</code></td>
+<td><code>127.0.0.1</code></td>
+<td>Loopback; <code>0.0.0.0</code> only for deliberate container/remote hosting</td>
+</tr>
+<tr>
+<td><code>SDO_ALLOW_REMOTE</code></td>
+<td>unset</td>
+<td>Must be <code>1</code> to enable non-loopback binding</td>
+</tr>
+<tr>
+<td><code>SDO_ALLOWED_HOSTS</code></td>
+<td>unset</td>
+<td>Comma-separated exact hostnames for remote requests; no wildcard</td>
+</tr>
+</tbody>
+</table>
+<p>Only the server uses these environment variables. Do not place cloud credentials into browser files.</p>
+<h2>Optional container test</h2>
+<p>The Dockerfile is an example; review and pin the base-image digest for an approved release. It adds no cloud credentials and no application dependency installation. From the generated game directory:</p>
+<pre><code class="language-bash">docker build -t sdo-story1-local .
+docker run --rm -p 127.0.0.1:4175:8080 -e PORT=8080 -e SDO_HOST=0.0.0.0 -e SDO_ALLOW_REMOTE=1 -e SDO_ALLOWED_HOSTS=127.0.0.1,localhost sdo-story1-local
+</code></pre>
+<p>This maps the container only to the host computer's loopback address. Stop with Control+C. Building the container requires access to the selected base-image registry; playing the already built local game does not.</p>
+<h2>Example cloud deployment process</h2>
+<p>Create a separate test project/service, build the reviewed container for the platform, configure port/binding settings, and set <code>SDO_ALLOWED_HOSTS</code> to the actual service/custom hostname. Put HTTPS and access control at the platform/ingress layer. Keep the service private for reviewer testing. Do not copy the production project's credentials, service account, access codes, Firestore rules or dataset.</p>
+<p>For Google Cloud Run, the ingress container must listen on <code>0.0.0.0</code> and its supplied <code>PORT</code>; the platform terminates TLS. Enable the explicit remote settings above only for that separate deployment. Obtain the service hostname from your own environment. No project identifier or automatic deployment command is preconfigured here.</p>
+<p>AWS/Azure/container hosts can use the same static server contract. Static object hosting is also possible for <code>public/</code>, but requires a deliberately configured site root, MIME types, HTTPS and security headers. Do not assume uploading files configures those policies.</p>
+<h2>Adding central results later</h2>
+<p>Treat this as a new development/security task: authenticated participant identity, consent, per-user authorization, server-side quiz grading and survey schema validation, anti-replay/rate controls, storage retention/deletion, logs, tests and secret management. Change CSP only to the deliberately approved API origin. The current package contains no dormant production connector to enable.</p>
+<p>Official references: <a href="https://docs.cloud.google.com/run/docs/container-contract">Cloud Run container contract</a>, <a href="https://nodejs.org/api/http.html">Node HTTP server</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/connect-src">CSP connect-src</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/media-src">CSP media-src</a>.</p>
+</main></html>

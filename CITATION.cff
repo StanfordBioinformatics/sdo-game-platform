@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Use the approved release metadata and actual archive identifier after publication. This is a private-review candidate."
+title: "SDO Game Platform — Original Story 1 Local Edition"
+version: "0.3.0-rc.1"
+type: software
+repository-code: "https://github.com/StanfordBioinformatics/sdo-game-platform"
+# Add the approved software authors and actual release DOI before publication.

@@ -1,0 +1,14 @@
+reports/
+release/
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+story1-local-results*.json
+.reports/
+.i18n-backups/
+.git/

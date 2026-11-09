@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "status": "private-review-candidate",
+  "license": "Public redistribution terms must be approved by the rights holder.",
+  "assets": [
+    {
+      "path": "assets/audio/animals/camel.mp3",
+      "sourceSha256": "3e5e40a66c6e7f28d4ffb1d0f1b00382087b41b77d31e1f9a1ecabca2018b836",
+      "sha256": "270adfbe7b5a4659a5576eaf4e1a0aeb771e9888f7922bd8ff2e4aaf332bae77",
+      "bytes": 49536,
+      "metadataRemoved": [
+        "ID3v2"
+      ]
+    },
+    {
+      "path": "assets/audio/animals/elephant.mp3",
+      "sourceSha256": "8e9fb90a730ecb6ce967b9ee726a7e296df6865e1572545b3346817ce12cbb3b",
+      "sha256": "6a8b8422730a4e5a1a3ddfcd25144f72ca88ade9814706b758c7716a1d719412",
+      "bytes": 193536,
+      "metadataRemoved": [
+        "ID3v2"
+      ]
+    },
+    {
+      "path": "assets/audio/animals/toucan_squawk.mp3",
+      "sourceSha256": "3dfc2966a126058155b8f9f00f608f3b177cb22c674e659efcff336037ae7ee0",
+      "sha256": "863f63074790ff3b3306445e6e8c543a117e3e0d4f61fba778362a5dc34c8b4c",
+      "bytes": 97344,
+      "metadataRemoved": [
+        "ID3v2"
+      ]
+    },
+    {
+      "path": "assets/audio/dust_and_tumbleweeds.mp3",
+      "sourceSha256": "2f1e03c0fc7647e7008d34d9b83b14d0d1ae334f0c1e4cc48e615413f8f49123",
+      "sha256": "b6d135b032e0022e1acc2ff58d182dcc966f95f47870645814ef189f736348ef",
+      "bytes": 2214288,
+      "metadataRemoved": [
+        "ID3v2"
+      ]
+    },
+    {
+      "path": "assets/audio/sands_of_discovery.mp3",
+      "sourceSha256": "763fe6dc21c6c5fe66a6636302f9291abdfeafd78d571ac5027e6773427a6dd6",
+      "sha256": "e9c82cf670ab313394c4ee9cb8497af4701bf31f4e64a90efb7292449f294458",
+      "bytes": 1290448,
+      "metadataRemoved": [
+        "ID3v2"
+      ]
+    },
+    {
+      "path": "assets/audio/story1/guards.mp3",
+      "sourceSha256": "e522d604d7e3a1b4523a0f9a07e7d82de7ddce6748a0913d0138fd457f4cf5b4",
+      "sha256": "e903af35c9bc73f7c52b7d255d229fe2e54b61ddcf180958cfeb810c80b09c6c",
+      "bytes": 74112,
+      "metadataRemoved": [
+        "ID3v2"
+      ]
+    },
+    {
+      "path": "assets/lesson-figures/mira_volcano_step1_compare_groups.png",
+      "sourceSha256": "30ba997d7d5bbba3d65d3bc7f0047a54b95847a050046c71a7c617aa4e13a818",
+      "sha256": "cdf1909eaa9b0079780c4e750a3e643ff08fe1393135e2c9ebf141a9c6f3a41c",
+      "bytes": 1012198,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/lesson-figures/mira_volcano_step8_candidates.png",
+      "sourceSha256": "6ea0004f4dce562f701ae399cf4c4226d7831ea49068a9ee04f1b1765bc2d39b",
+      "sha256": "8a61a6f8a7a6545045541be54b698178b2c836daf2f99f554d0bf32d220e3033",
+      "bytes": 1076625,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_00_why_pictures_matter.png",
+      "sourceSha256": "26588ffab8c52f64acfaef13db12bbf232459347b9a30554786a3a383aa4f524",
+      "sha256": "f98f5266de3a449d8125afa28d97df34097595a5cced6a7f695a6e857c0a274e",
+      "bytes": 2823234,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_01_center_queue.png",
+      "sourceSha256": "e6091edd9f0cbfe37e31bf376faa80e808806b9f576997c351f44146b8684f89",
+      "sha256": "e026f16d94c0a176d23d7a8fc2c11b3798eaf0a69858af3b5f123c751a63d4e0",
+      "bytes": 2848123,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_02_outlier_acrobat.png",
+      "sourceSha256": "9c2ace0761db9f1d6d5f8804c05dd5559044e2ace1cda4816ac212b4277a40e1",
+      "sha256": "2c40e22114599e47b062bb0de246c8e3fdd0b87cf42902b989d95f307e466cb2",
+      "bytes": 2678301,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_03_spread_kite_kids.png",
+      "sourceSha256": "c28a609ef8f23ec576643f90aed407206136803a3387a4b143b5d3e34029e430",
+      "sha256": "d93e6ed5a9001cc6e173e9b4946fd6d38e8dad8999462a11916cbae16df299fd",
+      "bytes": 2768399,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_04_same_cup_tea_taster.png",
+      "sourceSha256": "8cf007dd46e6306dd762385f2b15be429549bc4c6eb577e1027f04d704624934",
+      "sha256": "9987ca23802e5d8eb86bb5ba1d3dd1b03b1e76ea95a5ce15cafa46e42cc9db0d",
+      "bytes": 2716416,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_05_market_pair_twins.png",
+      "sourceSha256": "e7f65de671c3ce6a329d15fbc736357fca94b29cddec9a3f314e959e4a573d8d",
+      "sha256": "6afcafc2df355ea236c85d9ed85122e28de5ab2fe6e0e18d3d2a3e9ba1df6570",
+      "bytes": 2808370,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_06_spice_heatmap_stall.png",
+      "sourceSha256": "62c4b858e43ffa6d92999a5fdaf98e79101dc9b8fc8840d1b8e8a983ef976406",
+      "sha256": "64b8e49ba5cec47019469cb6c118b7101476085360a72eb392ca48deca55b066",
+      "bytes": 2876766,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_07_neighborhood_festival.png",
+      "sourceSha256": "ed29859d02ca1dda8646067f095f1b2819eea63bb91502f12c2912feca6e35cd",
+      "sha256": "bd2181a9743002ce7cca9d6b7ac61c837ad64fadb9a876e36fd5aa1cea3c2a75",
+      "bytes": 2989577,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_08_community_potluck_pca.png",
+      "sourceSha256": "0a2de4c516cdbfec9a08b6fdd1e75c79656b6e415dedb6b3d0dfa355404a36e4",
+      "sha256": "23e709ae9f522ab30555bedb0c549b6025442e6543ae1b5dc50e926b2b6a0e0f",
+      "bytes": 2867989,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/life-examples/story1/life_example_09_festival_fireworks.png",
+      "sourceSha256": "ba55145afcde84ea3fabf64bf95bd3a1bba55b583c37b948de88802faa7dd024",
+      "sha256": "ba55145afcde84ea3fabf64bf95bd3a1bba55b583c37b948de88802faa7dd024",
+      "bytes": 2848890,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/menu/highlights/story_feature_statistics.png",
+      "sourceSha256": "6df131fc5a6d1bb92c6b35a31df02e729447f6c143608045ebf6d0864c8db9d7",
+      "sha256": "6df131fc5a6d1bb92c6b35a31df02e729447f6c143608045ebf6d0864c8db9d7",
+      "bytes": 2264181,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/menu/landing_intro_bg.png",
+      "sourceSha256": "e6b7e7a640f62b7caa310308c4ed7f2e9f22b95c729b9c2725b0a8ead3bd8d62",
+      "sha256": "e6b7e7a640f62b7caa310308c4ed7f2e9f22b95c729b9c2725b0a8ead3bd8d62",
+      "bytes": 3899255,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/menu/select_bg.png",
+      "sourceSha256": "8da1e7706a094a5e574364f14e63de9e076199f37b810c1ca51def2d30e51d81",
+      "sha256": "8da1e7706a094a5e574364f14e63de9e076199f37b810c1ca51def2d30e51d81",
+      "bytes": 2776397,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/menu/stanford_data_ocean.png",
+      "sourceSha256": "acba13632d14e587ddc603160316bc913b5cb0ae3d1c584bce8742b7ff69e154",
+      "sha256": "acba13632d14e587ddc603160316bc913b5cb0ae3d1c584bce8742b7ff69e154",
+      "bytes": 247658,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/menu/story_statistics.png",
+      "sourceSha256": "3d762f7b76a5e9fb653968b582e3b231d2182bc096fe5f6336116c7e1ab1dd0b",
+      "sha256": "3d762f7b76a5e9fb653968b582e3b231d2182bc096fe5f6336116c7e1ab1dd0b",
+      "bytes": 1872898,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/leila_dunes.png",
+      "sourceSha256": "99e0fd55ec1de2b446d0483837e4507220d659c119c451ef9887463e12635606",
+      "sha256": "99e0fd55ec1de2b446d0483837e4507220d659c119c451ef9887463e12635606",
+      "bytes": 447253,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/sinbad.png",
+      "sourceSha256": "3e93f7d51c3b381db77fbe3edb6d54965877ed39e7d00e31d9a716f746c16d6c",
+      "sha256": "3e93f7d51c3b381db77fbe3edb6d54965877ed39e7d00e31d9a716f746c16d6c",
+      "bytes": 470124,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/teachers/basim.png",
+      "sourceSha256": "3343c4ece62af69827f9d7451f33a46cb3952ca367ffbf30b22b466c44ba6a88",
+      "sha256": "3343c4ece62af69827f9d7451f33a46cb3952ca367ffbf30b22b466c44ba6a88",
+      "bytes": 1701166,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/teachers/dalia.png",
+      "sourceSha256": "205cd0f630ef915781d1bcfb631031be66b716645fcf5642bdb341bd06c11742",
+      "sha256": "205cd0f630ef915781d1bcfb631031be66b716645fcf5642bdb341bd06c11742",
+      "bytes": 1476781,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/teachers/farid.png",
+      "sourceSha256": "e6d1e6c4b8e5b5b9fdf7dad67afe2fecc18293913048759759139e92be493dad",
+      "sha256": "e814fd3c08c48b9bfa3c0dd630d4692cc0bb3f87bda9529f9f1cf7f056c8f400",
+      "bytes": 1613063,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/idris_modal.png",
+      "sourceSha256": "058acee7fa79c94090dbb12cb962779946ed5196bf274b8000c9e0a0c9d2dbd2",
+      "sha256": "662259a046b27e1442b9bfa3d9a146e609233d95420992ab9e07a571cef7a4ca",
+      "bytes": 378685,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/layla_story1.png",
+      "sourceSha256": "620df4e80ce2611a31c05cb9aa07f2df8dbe95899bcf7fde33e533d4c31d07fe",
+      "sha256": "620df4e80ce2611a31c05cb9aa07f2df8dbe95899bcf7fde33e533d4c31d07fe",
+      "bytes": 1362409,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/teachers/mira.png",
+      "sourceSha256": "0c0bfc779519afe45b39033a0539e2eed3770140fba540943404adb6f1069219",
+      "sha256": "bf613b2e677feb8db6875abc526a3fe3760ea50e1d6dcd46101c2a9e37dc3054",
+      "bytes": 340608,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/nuri.png",
+      "sourceSha256": "01b664862dc7dead2752f98254817ea38a99bd9173267706cf04c10ac1deeb65",
+      "sha256": "f2ffe7159cbbdece838b746593537dea707b8b5f0f2dec461e7d25d795ae1b34",
+      "bytes": 338452,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/qamar.png",
+      "sourceSha256": "4c7b4f419534057a619b93b2975c0d0ea9627ad105ffc2d4620b452aca9233e0",
+      "sha256": "4c7b4f419534057a619b93b2975c0d0ea9627ad105ffc2d4620b452aca9233e0",
+      "bytes": 1483565,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/portraits/teachers/rafiq.png",
+      "sourceSha256": "b97c79c8e773925c32d5dda0cacb5caf43b7012b4792f0cd7d6ddf55ef6bd4ad",
+      "sha256": "b6e2118a9a012307a00cfe72657a41416f6b93cbe6ecb64577c05324955fe6aa",
+      "bytes": 407749,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/safiya.png",
+      "sourceSha256": "084e03416df87491193db25dcbb72be91cca13ece4f76de8c7b3a512a95568c9",
+      "sha256": "a9ae452c5cb1fd90049cbe7d35576bb3ecd88892165f47d00b3e6d24767cb818",
+      "bytes": 384213,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/sinbad.png",
+      "sourceSha256": "bcb58fd697e730ffed3f8f100c5b0b1c1005fb920300ee30e1fb3901afc320a2",
+      "sha256": "48c31f1554a2fd736737c9dff48a15e45f8d72a329e531c4ac9ff372fe3519cc",
+      "bytes": 330980,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/portraits/teachers/sultan_modal.png",
+      "sourceSha256": "b370bf793be8c6527ec6f62aba2fc646e74da4c0138c8d22ca06c7fb9b0143be",
+      "sha256": "b370bf793be8c6527ec6f62aba2fc646e74da4c0138c8d22ca06c7fb9b0143be",
+      "bytes": 524188,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/props/mentor_nuri_v121.png",
+      "sourceSha256": "3144ed20bba114196d8c23f3d548842729b9d1db65320094b20911d7b8969e28",
+      "sha256": "3144ed20bba114196d8c23f3d548842729b9d1db65320094b20911d7b8969e28",
+      "bytes": 1058488,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/props/mentor_rafiq_v121.png",
+      "sourceSha256": "2afaed5847ed5bf31e82cb8b1510ebafccff2272846f69f5898b5adfba78bcdd",
+      "sha256": "2afaed5847ed5bf31e82cb8b1510ebafccff2272846f69f5898b5adfba78bcdd",
+      "bytes": 1481630,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/props/mentor_safiya_v121.png",
+      "sourceSha256": "430b40d39718b927a12ee10a3e17bce3caf8c774838015330e7e3325ec90b2a6",
+      "sha256": "bc28138b44a1d20654de6f9194e375f11b1cfc62a3c8b7567223de6c84e88c0c",
+      "bytes": 1206447,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/props/sultan_guard.png",
+      "sourceSha256": "8d0b0873f920c6c0958aec038f56214e47777f36de6d220962a9a6626247c71c",
+      "sha256": "8d0b0873f920c6c0958aec038f56214e47777f36de6d220962a9a6626247c71c",
+      "bytes": 1037048,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/select/hover/leila_dunes.png",
+      "sourceSha256": "e5d5bfcca372f33f3d61816702d62877918db810bfdbddcff727e30aa7107fec",
+      "sha256": "a1d998af53e9979b50161ce9afc7ed41a8c2451e18f86977aad5092334d48ecf",
+      "bytes": 2145189,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/select/hover/sinbad.png",
+      "sourceSha256": "f1c8685e8829a858469909bda39e7cc731ae759bd921f0dc3239381d0d36e8ee",
+      "sha256": "2fb3083f1a21fbd2c7c55d2771c38f03b133f55b8dad21901043381eea07314a",
+      "bytes": 2287614,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/select/leila_dunes.png",
+      "sourceSha256": "300c095e12cd64b063a6146fae1f409180b7b5277b64cec1af8107ee43000231",
+      "sha256": "300c095e12cd64b063a6146fae1f409180b7b5277b64cec1af8107ee43000231",
+      "bytes": 281612,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/select/sinbad.png",
+      "sourceSha256": "3e53d0167b14f9e306768bd094a94f2b9571a51dcb7ef27b91bf23ef33ef6fac",
+      "sha256": "3e53d0167b14f9e306768bd094a94f2b9571a51dcb7ef27b91bf23ef33ef6fac",
+      "bytes": 284195,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/ambient/bird_sheet.png",
+      "sourceSha256": "3c223b4a3bdc58956fa4e588009d66301ded7e0962d6caa9bc962c9e60bec997",
+      "sha256": "3c223b4a3bdc58956fa4e588009d66301ded7e0962d6caa9bc962c9e60bec997",
+      "bytes": 62523,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/ambient/camel_sheet.png",
+      "sourceSha256": "0e49e70108a8ea92a27b9a39341046532fd2b96d50983fe66933fe4907900ef3",
+      "sha256": "1179fa480c599840fd1c71e7514dc93d1c54105303b3243b2c7b0a3fb2f61939",
+      "bytes": 105094,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/sprites/ambient/elephant_sheet.png",
+      "sourceSha256": "0f3f72421e323ad71cc074cac0a559e0d1657a715e5e32dce3b0d014176002ce",
+      "sha256": "0f3f72421e323ad71cc074cac0a559e0d1657a715e5e32dce3b0d014176002ce",
+      "bytes": 134278,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/heroes/leila_dunes/sheet.png",
+      "sourceSha256": "444ea2c2e7df4041f4b335dd9256e8ef730af6646f836ea9859394bd74d258b5",
+      "sha256": "444ea2c2e7df4041f4b335dd9256e8ef730af6646f836ea9859394bd74d258b5",
+      "bytes": 317700,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/heroes/sinbad/sheet.png",
+      "sourceSha256": "9f9ec1b434d27211afc928c5240aaddd46932afaf9294f72bd14d95241f4d1a6",
+      "sha256": "9f9ec1b434d27211afc928c5240aaddd46932afaf9294f72bd14d95241f4d1a6",
+      "bytes": 324124,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/basim.png",
+      "sourceSha256": "cd5d8bb2951ca2e5c8910fc36673aad7b1bd5f3721c9b4fdaa02d14424bf0328",
+      "sha256": "cd5d8bb2951ca2e5c8910fc36673aad7b1bd5f3721c9b4fdaa02d14424bf0328",
+      "bytes": 1315921,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/dalia.png",
+      "sourceSha256": "d6f9a51b01b6470299d521d2c8c684ba26c8ae3842321e7e642082af7a513ff6",
+      "sha256": "d6f9a51b01b6470299d521d2c8c684ba26c8ae3842321e7e642082af7a513ff6",
+      "bytes": 1380735,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/farid.png",
+      "sourceSha256": "db31fe8c76e20d32c1b31f833d4139792a36edc7b8b32fe0083e3c63df5b9db7",
+      "sha256": "db31fe8c76e20d32c1b31f833d4139792a36edc7b8b32fe0083e3c63df5b9db7",
+      "bytes": 1429136,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/idris.png",
+      "sourceSha256": "a039280a8a7183d4f0caa0c4efc15409be7d979e925f15552938d49d92bfa73a",
+      "sha256": "a039280a8a7183d4f0caa0c4efc15409be7d979e925f15552938d49d92bfa73a",
+      "bytes": 228821,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/layla_story1.png",
+      "sourceSha256": "2dc6998fcf26802f76589903a0c00cc28681a6b5843d0cff7099b7a168ff58c5",
+      "sha256": "2dc6998fcf26802f76589903a0c00cc28681a6b5843d0cff7099b7a168ff58c5",
+      "bytes": 631505,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/mira.png",
+      "sourceSha256": "c75728d8476bd8898ce782a765896432957bd39d52850503daee3f7cda1c5732",
+      "sha256": "c75728d8476bd8898ce782a765896432957bd39d52850503daee3f7cda1c5732",
+      "bytes": 1000059,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/nuri.png",
+      "sourceSha256": "89096974ca23e261ee029fb752f7904ccc8fc8548f9d3b152a0d5d49e425a96b",
+      "sha256": "89096974ca23e261ee029fb752f7904ccc8fc8548f9d3b152a0d5d49e425a96b",
+      "bytes": 1162376,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/qamar.png",
+      "sourceSha256": "109529a6a123f3a51f1e69537dbcd2f62509ee6f319689725f480bca3ac2b198",
+      "sha256": "109529a6a123f3a51f1e69537dbcd2f62509ee6f319689725f480bca3ac2b198",
+      "bytes": 544380,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/rafiq.png",
+      "sourceSha256": "5cc0534adef0848d557f872407acdd1829cb8b1a45b5f2d4245617757333b257",
+      "sha256": "5cc0534adef0848d557f872407acdd1829cb8b1a45b5f2d4245617757333b257",
+      "bytes": 1127501,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/safiya.png",
+      "sourceSha256": "bc6e25b94e02ea54038ee6366085ed6971c713aba4af132ecb2eb6b4ce9f3fad",
+      "sha256": "bc6e25b94e02ea54038ee6366085ed6971c713aba4af132ecb2eb6b4ce9f3fad",
+      "bytes": 1233515,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/sprites/teachers/sinbad.png",
+      "sourceSha256": "949addc1af8c75f1dc67f52f3b65521712f54a98cbb1bca21dab232e0c0df8f3",
+      "sha256": "949addc1af8c75f1dc67f52f3b65521712f54a98cbb1bca21dab232e0c0df8f3",
+      "bytes": 1115675,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_edge_palm_cluster.png",
+      "sourceSha256": "c3fe6ad133d8501750d934424455fc49e93f9f8961a26fd855874c0cb592522a",
+      "sha256": "c3fe6ad133d8501750d934424455fc49e93f9f8961a26fd855874c0cb592522a",
+      "bytes": 1707426,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_00_start.png",
+      "sourceSha256": "922016da875d9e37edfd5d3f0b95224d488278127bb94004ddb27228fe4d2267",
+      "sha256": "922016da875d9e37edfd5d3f0b95224d488278127bb94004ddb27228fe4d2267",
+      "bytes": 1184464,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_01_boat_foreground.png",
+      "sourceSha256": "67b796367bcc173cb9951fa84edaf0d98460a3300c8651355bf14e10fb417ea4",
+      "sha256": "67b796367bcc173cb9951fa84edaf0d98460a3300c8651355bf14e10fb417ea4",
+      "bytes": 1231193,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_01_empty.png",
+      "sourceSha256": "2b21acc4c6d3ad9f2a94efd33858365460dc34d77466638f3700104ec9bc3915",
+      "sha256": "393c3205b963ad7e69ff0ae478ac02fd0212fbd9c7ab46c8dec2665827115ca1",
+      "bytes": 1860053,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/story1/story1_panel_02_red_training_stall.png",
+      "sourceSha256": "0efb620a213c480b0f43dd2ad84fb456054d6f1c314359bda437bdb7749c20b1",
+      "sha256": "0efb620a213c480b0f43dd2ad84fb456054d6f1c314359bda437bdb7749c20b1",
+      "bytes": 1033778,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_03_spread_shop.png",
+      "sourceSha256": "f76461275515e1fc79adc3305fcce0c1510999fc6f5a7a2401c648141d8afc98",
+      "sha256": "b1c575f716d323dc178a9100fb59b10aec56c49a14ae5ff742c8f5ec20dfb396",
+      "bytes": 1872869,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/story1/story1_panel_04_normalization_canopy.png",
+      "sourceSha256": "a46674b56ca37ffe510df87f55bc2d7f661e99078de5d183c92b0954d64b9b7d",
+      "sha256": "a46674b56ca37ffe510df87f55bc2d7f661e99078de5d183c92b0954d64b9b7d",
+      "bytes": 1344886,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_05_correlation_gate.png",
+      "sourceSha256": "3b6928e93a051a90c335f8a78150934da749ddd2a2257367df5eb4df2c36f728",
+      "sha256": "93bad7e60a6e7d1bed2378dfeaf56ccb0dca038f84be6a4c0ac2a5cdb727c044",
+      "bytes": 1919216,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/story1/story1_panel_06_gene_heatmap_stall.png",
+      "sourceSha256": "4b6965f89402dd4ed3ea3495831e6fc0a8673f9f5ed87f038dd88f41bf1ce010",
+      "sha256": "ce8968dab61103b6abcde38ec91c65014fa84371c65bbb337ba291b31e8940c6",
+      "bytes": 1765705,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/story1/story1_panel_07_umap_market.png",
+      "sourceSha256": "e436e403d93920b0a9cbac9ef440b6df6bdb32cda371c60fcd57e8fb573ac7f7",
+      "sha256": "e436e403d93920b0a9cbac9ef440b6df6bdb32cda371c60fcd57e8fb573ac7f7",
+      "bytes": 1454021,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_08_pca_evidence_hall.png",
+      "sourceSha256": "0e55f8598ae601278c2237472a2e38671f7f58a8cfd4fde1cba6f97caa388c45",
+      "sha256": "0e55f8598ae601278c2237472a2e38671f7f58a8cfd4fde1cba6f97caa388c45",
+      "bytes": 1488034,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/story1_panel_09_final_promenade.png",
+      "sourceSha256": "71e6e09c32f511b44cd9ee618e6325c0c0e36562cc8f53b071eb6623c6fcb704",
+      "sha256": "ae6d3ded1bb21bc74a28246e4b5d09a73471d6268e297a619b0476239e11b462",
+      "bytes": 1859602,
+      "metadataRemoved": [
+        "eXIf",
+        "iTXt"
+      ]
+    },
+    {
+      "path": "assets/story1/story1_panel_10_grand_hall.png",
+      "sourceSha256": "e68c006b98dfc0c4ee68e5610c01803a90a96afd10e869d0a569e71e188d3678",
+      "sha256": "e68c006b98dfc0c4ee68e5610c01803a90a96afd10e869d0a569e71e188d3678",
+      "bytes": 1280884,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/sultan_audience.png",
+      "sourceSha256": "03b0f2193a3c71d40f0e82abf45e8caaef14d029741c60c049cc1bdc66952f37",
+      "sha256": "03b0f2193a3c71d40f0e82abf45e8caaef14d029741c60c049cc1bdc66952f37",
+      "bytes": 2383212,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1/sultan_audience_banner.png",
+      "sourceSha256": "562c949c894d8c0da4d725be785b77a4da75859d76db84c828a09282e4393845",
+      "sha256": "562c949c894d8c0da4d725be785b77a4da75859d76db84c828a09282e4393845",
+      "bytes": 595649,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1_intro/leila_intro_portrait.png",
+      "sourceSha256": "99e0fd55ec1de2b446d0483837e4507220d659c119c451ef9887463e12635606",
+      "sha256": "99e0fd55ec1de2b446d0483837e4507220d659c119c451ef9887463e12635606",
+      "bytes": 447253,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1_intro/sinbad_intro_portrait.png",
+      "sourceSha256": "3e93f7d51c3b381db77fbe3edb6d54965877ed39e7d00e31d9a716f746c16d6c",
+      "sha256": "3e93f7d51c3b381db77fbe3edb6d54965877ed39e7d00e31d9a716f746c16d6c",
+      "bytes": 470124,
+      "metadataRemoved": []
+    },
+    {
+      "path": "assets/story1_intro/story1_intro_scene1.png",
+      "sourceSha256": "2f6d15123cdf4528b3db079d4381535a3f9971299923b535ea31f84c7c143d03",
+      "sha256": "bc515c071f9c4315a53abcf683482de8697084429833e5d59d0d7ccb186961ca",
+      "bytes": 2457394,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    },
+    {
+      "path": "assets/story1_intro/story1_intro_scene2.png",
+      "sourceSha256": "430cd38f3d64fec3dd022b2d34de32563c098d9fece0b251dd478da483e0bf3d",
+      "sha256": "53bcd56d6c5385ed86f67e868893b6ab2cb49d7383dc79e9c29361f72b5586c6",
+      "bytes": 2679718,
+      "metadataRemoved": [
+        "caBX"
+      ]
+    }
+  ]
+}

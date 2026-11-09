@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/StanfordBioinformatics/sdo-game-platform",
+  "version": "0.3.0-rc.1",
+  "authors": [],
+  "copyrightHolder": "",
+  "codeLicense": "",
+  "mediaLicense": "",
+  "approvals": {
+    "authorsApproved": false,
+    "codeLicenseApproved": false,
+    "mediaLicenseApproved": false,
+    "privacyReviewApproved": false
+  },
+  "note": "Private local-review candidate. Populate accurate terms and approvals before public release."
+}

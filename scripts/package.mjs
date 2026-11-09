@@ -1,0 +1,8 @@
+import fs from'node:fs';import path from'node:path';import{fileURLToPath}from'node:url';import{spawnSync}from'node:child_process';import{verify}from'./integrity.mjs';import{zipFiles}from'./zip.mjs';
+const root=fs.realpathSync(path.join(path.dirname(fileURLToPath(import.meta.url)),'..'));
+verify(root);const a=spawnSync(process.execPath,['scripts/audit.mjs'],{cwd:root,stdio:'inherit'});if(a.status!==0)process.exit(1);
+const meta=JSON.parse(fs.readFileSync(path.join(root,'publication.json'))),candidate=process.argv.includes('--candidate');
+if(!candidate&&!Object.values(meta.approvals).every(x=>x===true))throw new Error('Public release blocked: approvals remain pending. Use --candidate for a private-review package.');
+if(!candidate){if(!Array.isArray(meta.authors)||!meta.authors.length||!meta.authors.every(x=>typeof x.name==='string'&&x.name.trim())||!meta.copyrightHolder?.trim()||!meta.codeLicense?.trim()||!meta.mediaLicense?.trim())throw new Error('Public release blocked: complete the real author/copyright/license metadata.');for(const p of ['LICENSE','MEDIA-LICENSE.md','MEDIA-CREDITS.md'])if(!fs.existsSync(path.join(root,p)))throw new Error('Approved public notice is missing: '+p);}
+const m=JSON.parse(fs.readFileSync(path.join(root,'distribution.json'))),bytes=zipFiles(m.files.map(p=>({name:'sdo-game-platform/'+p,bytes:fs.readFileSync(path.join(root,p))})));
+const folder=path.join(root,'release');fs.mkdirSync(folder,{recursive:true});const output=path.join(folder,`sdo-story1-original-ui-${candidate?'candidate-':''}${Date.now()}.zip`);fs.writeFileSync(output,bytes,{flag:'wx'});console.log('Created: '+output);console.log('No upload or deployment was performed.');

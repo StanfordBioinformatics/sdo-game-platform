@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quick start</title><style>body{font:17px/1.65 system-ui,sans-serif;max-width:940px;padding:28px;margin:auto;color:#172554;background:#fff}nav{font-size:13px;display:flex;flex-wrap:wrap;gap:12px;border-bottom:1px solid #cbd5e1;padding-bottom:18px}a{color:#1d4ed8}h1{line-height:1.2}pre{background:#f1f5f9;padding:16px;overflow:auto}code{font-size:14px}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #cbd5e1}p{max-width:85ch}</style><nav><a href="index.html">SDO Game Platform</a> <a href="quick-start.html">Quick start</a> <a href="learner-guide.html">Learner guide</a> <a href="architecture.html">Architecture and source boundaries</a> <a href="authoring.html">Editing lessons, quizzes and stories</a> <a href="assets.html">Images, sprites and music</a> <a href="storage.html">Surveys and local saving</a> <a href="security.html">Privacy and security boundaries</a> <a href="cloud-hosting.html">Optional cloud hosting</a> <a href="reviewer-guide.html">Reviewer and tester checklist</a> <a href="paper-alignment.html">Paper and editor notes</a> <a href="publication.html">Private repository and public release</a> <a href="testing.html">Testing and known limits</a></nav><main><h1>Quick start</h1>
+<h2>Start locally</h2>
+<p>Use Node.js 22 or newer. From this generated game directory:</p>
+<pre><code class="language-bash">npm run verify
+npm run check
+npm start
+</code></pre>
+<p>Open the exact printed address, normally <code>http://127.0.0.1:4175</code>. Do not double-click the HTML file. Keep the Terminal open. Stop with Control+C. There is no npm install step for runtime or Node tests.</p>
+<p>Port already busy? Stop a previous demo, or use:</p>
+<pre><code class="language-bash">PORT=4176 npm start
+</code></pre>
+<p>Use the same protocol, hostname, port and browser profile to resume the same local saved game. Changing the port or switching between localhost and 127.0.0.1 creates a different browser storage origin. An empty session on a different origin does not mean the earlier one was deleted.</p>
+<h2>What happens</h2>
+<p>The original hero/story selection screen opens without a login. Select Sinbad or Leila, then start. The original pre-survey appears before gameplay. Walk through the route, meet teachers, study the slides and life examples, play optional mini-games, and answer the quizzes. The Grand Hall challenge and post-survey finish Story 1.</p>
+<h2>Results</h2>
+<p>The small <strong>Local save</strong> menu exports the current browser's results or resets only this edition's storage. Exported files belong outside the source repository. Clearing site data or using private browsing can remove local progress. Browser storage is not a backup.</p>
+</main></html>
