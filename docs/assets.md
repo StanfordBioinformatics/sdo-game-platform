@@ -20,3 +20,6 @@ The original engine renders backgrounds, walking lanes, characters and ambient a
 
 ## Before public sharing
 Approve distribution terms for every image, soundtrack, sound effect and logo. Permission to test locally is not a blanket public license. Do not describe all media as MIT simply because a software license is selected. Keep required attribution in a public rights/credit notice when metadata is removed.
+
+## AI-assisted media provenance
+The illustrations and sprites were generated for the project with OpenAI GPT-5.5 and selected/integrated by Stanford Deep Data Research Center. The music was generated with Mozart AI before June 20, 2026 according to the project team and falls within the Vested Output date window in Section 6.1 of the provider's terms, pending confirmation of generation records. Animal sound-effect provenance remains to be checked separately. Media credits and downstream reuse status are documented in `MEDIA-LICENSE.md` and `MEDIA-CREDITS.md`; the code MIT license does not cover these assets.

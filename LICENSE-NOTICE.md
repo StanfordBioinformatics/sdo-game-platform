@@ -1,5 +1,18 @@
-# Licensing review required
+# Software and media licensing
 
-This candidate contains original source, teaching content and media selected from the owner's game repository, plus a local-only adaptation. The export does not establish or grant a new public license for original materials.
+The source code is presented under the MIT license in `LICENSE`, with the
+Stanford Deep Data Research Center listed as the project author. The correct
+legal copyright holder and Stanford authorization must be confirmed before the
+repository is made public. Existing third-party components retain their own
+licenses and notices.
 
-Use for the authorized local/private review. Before public distribution, obtain and record the rights holder’s approved software and media licenses, attribution, and any applicable branding permissions. Replace this notice with, or supplement it by, the approved license notices. Do not assume a software license also covers songs, images or trademarks.
+**Images, sprites, teaching artwork, music, sound effects and trademarks are
+not covered by this software MIT license.** The team reports that music made
+with Mozart AI before June 20, 2026 qualifies as Vested Output with commercial
+use rights under Section 6.1 of Mozart AI's terms; downstream media reuse
+permissions remain separately documented and unapproved. See
+`MEDIA-CREDITS.md` and `MEDIA-LICENSE.md`.
+
+This repository remains a **private review candidate**. `publication.json`
+retains the approval gates until the appropriate institutional, media and
+privacy reviews are complete.

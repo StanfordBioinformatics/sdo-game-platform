@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "private-review-candidate",
-  "license": "Public redistribution terms must be approved by the rights holder.",
+  "license": "MIT applies to code only. Music is reported as Mozart AI Vested Output created before 2026-06-20 (Section 6.1, generation records pending); third-party redistribution and sound-effect provenance require separate review. See MEDIA-LICENSE.md and MEDIA-CREDITS.md.",
   "assets": [
     {
       "path": "assets/audio/animals/camel.mp3",

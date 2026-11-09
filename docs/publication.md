@@ -1,28 +1,38 @@
-# Private repository and public release
+# Release, reproducibility and rights
 
-## Private review first
-Suggested repository: `StanfordBioinformatics/sdo-game-platform`, initially private. Use a new repository without production Git history. The generated folder is the candidate source checkout; do not add the original repository, builder fixtures, raw source-review dump, `.env`, `.venv`, reports, exported responses or unreviewed assets.
+## Repository and scope
+The canonical source repository is
+[`StanfordBioinformatics/sdo-game-platform`](https://github.com/StanfordBioinformatics/sdo-game-platform).
+This distribution contains the standalone, locally runnable Story 1 edition.
+It does not include production authentication, private research records,
+other story modules, backend services or GCP deployment requirements.
 
-Before Git initialization, `git rev-parse --show-toplevel` should fail in a truly independent folder. After `git init -b main`, the reported top level must equal this generated game directory. Review your commit name/email and staged file list. GitHub CLI authentication is separate from game login and is never included in the game.
+## Licensing
+The project author is **Stanford Deep Data Research Center**. The software
+license is **MIT** (see `LICENSE`), subject to confirmation that the named
+copyright holder is authorized to issue the license. AI-assisted creation is
+disclosed in `MEDIA-CREDITS.md`. Mozart AI music generated before June 20,
+2026 is reported as Vested Output under Section 6.1 of the provider's terms;
+its creation dates and downstream redistribution terms still require review,
+as do the visual assets and sound effects (`MEDIA-LICENSE.md`). Stanford
+branding is not granted for third-party reuse by the MIT license.
 
-## Publication metadata
-`publication.json` deliberately starts with approvals false. Fill accurate software authors, copyright holder, code license and media license/credits. Obtain any institutional/branding approvals. `LICENSE-NOTICE.md` is a review notice, not a public license grant. Add the real approved `LICENSE`, `MEDIA-LICENSE.md`, and `MEDIA-CREDITS.md` notices before public release. Update `CITATION.cff` with the actual approved author list and release version.
+## Private review
+The release remains private while the full Story 1 gameplay walkthrough,
+browser tests, media rights, institutional ownership, brand permissions,
+and privacy/security checks are completed. `publication.json` tracks the
+approval gates. Refreshing checksums never substitutes for legal review.
 
-Review all changed/new files, then update integrity metadata:
+After reviewing edits, run:
 
 ```bash
 npm run refresh-manifest -- --reviewed
-npm run check
 npm run verify
+npm run check
 npm run pack:release -- --candidate
 ```
 
-The candidate archive appears in `release/`. The packer reads the explicit distribution inventory, not the full working folder. It does not upload or deploy anything.
-
-The public packaging command without `--candidate` additionally requires all approvals to be true. That flag check records your review; it does not obtain legal permission or prove privacy.
-
-## Push sequence
-Run local manual/browser tests first. Create the empty private organization repo, then initialize Git in this clean folder, stage deliberately and inspect `git diff --cached --name-only` and `git diff --cached --check`. Commit, add the exact new organization remote and push. No production remote should be present. Check the included CI before considering public visibility.
-
-## Version and citation
-Create an immutable tag for an approved release after packaging and tests. Archive that release using your selected archive service. Use the actual assigned identifier in the manuscript. Any teaching or implementation change should receive a new tag/package; do not silently retag.
+The candidate archive is written to `release/`; packaging does not deploy
+or upload files. Use a separate, newly tagged release for public publication
+once approvals are complete. Do not invent a DOI; include an assigned DOI
+only when the release has actually been archived.

@@ -421,7 +421,7 @@
     "nuri_gene_heatmap"
   ],
   "adaptations": [
-    "Original renderer and stylesheet retained; not the replacement miniature demo.",
+    "Original renderer and stylesheet retained for the standalone Story 1 edition.",
     "Production authentication, operations polling and cloud persistence removed.",
     "Local browser progress, answer records, export and reset added.",
     "Required pre/post surveys fail closed; completion requires all original quiz questions.",

@@ -1,7 +1,7 @@
 # Testing and known limits
 
 ## Node checks
-`npm run check` runs syntax checks, content/local-state/server tests and a bounded release audit. It does not call GCP or modify your source repository. Tests use canonical temporary paths to avoid the macOS `/var` versus `/private/var` fixture failure encountered in the earlier importer.
+`npm run check` runs syntax checks, content/local-state/server tests and a bounded release audit. It does not call GCP or modify your source repository. Temporary test resources use resolved filesystem paths to support repeatable local testing.
 
 `npm run verify` checks the distribution checksums. A changed file means intentional edits or unexpected modification; do not assume corruption without reviewing the change. After deliberate source changes, use the manifest refresh workflow, not hand-edited hashes.
 
@@ -20,4 +20,4 @@ The script creates a local server on a free port, checks selector/pre-survey/int
 The full 11-lesson manual walkthrough and audio listening test are still required. The smoke test does not prove that every teacher can be reached or every optional mini-game works on every device.
 
 ## Evidence distinctions
-The build kit's tests exercise its transformation logic, media handling and isolated local adapter using synthetic fixtures. They are not a completed visual/browser test of the owner's unmounted original assets. After assembling from your original repository, the generated tests and real-browser/manual review operate on the actual selected source/media.
+Automated checks validate core content, storage, server behavior and file integrity. They are not a substitute for the full browser walkthrough, audio inspection or verification that the curriculum corresponds to a particular study version.
