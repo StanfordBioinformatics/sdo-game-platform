@@ -1,4 +1,4 @@
-# SDO Game Platform — Original Story 1, Local Edition
+# SDO Game Platform (Original Story 1, Local Edition)
 
 This is the locally runnable **original Story 1 game interface**. It includes the native renderer, walking scenes, two playable heroes, teachers, mini-games, quizzes, pre/post surveys, illustrations and music curated by the Stanford Deep Data Research Center.
 
