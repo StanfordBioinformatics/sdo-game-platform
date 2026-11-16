@@ -1,4 +1,17 @@
-# SDO Game Platform (Original Story 1, Local Edition)
+
+<div align="center">
+  <img src="docs/images/sdo-game.png" alt="SDO Omics Game logo" width="200">
+
+  <h1>SDO Omics Game</h1>
+
+  <strong>Learn omics through stories, exploration, and play.</strong>
+</div>
+
+**SDO Omics Game** is a story-driven educational game from the Stanford Deep Data Research Center. It introduces learners to bioinformatics, multi-omics, and data-driven biomedical concepts through interactive characters, challenges, and hands-on activities.
+
+## Original Story 1 — Local Edition
+
+**This repository contains a locally runnable, private-review version of the original Story 1 experience, not the production SDO platform.** The setup and deployment limitations below apply to this edition.
 
 This is the locally runnable **original Story 1 game interface**. It includes the native renderer, walking scenes, two playable heroes, teachers, mini-games, quizzes, pre/post surveys, illustrations and music curated by the Stanford Deep Data Research Center.
 
