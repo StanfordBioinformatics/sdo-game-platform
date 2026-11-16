@@ -2,12 +2,12 @@
 <div align="center">
   <img src="docs/images/sdo-game.png" alt="SDO Game logo" width="200">
 
-  <h1>SDO Omics Game</h1>
+  <h1>SDO Game</h1>
 
   <strong>Learn omics through stories, exploration, and play.</strong>
 </div>
 
-**SDO Omics Game** is a story-driven educational game from the Stanford Deep Data Research Center. It introduces learners to bioinformatics, multi-omics, and data-driven biomedical concepts through interactive characters, challenges, and hands-on activities.
+**SDO Game** is a story-driven educational game from the Stanford Deep Data Research Center. It introduces learners to bioinformatics, multi-omics, and data-driven biomedical concepts through interactive characters, challenges, and hands-on activities.
 
 ## Original Story 1 — Local Edition
 
