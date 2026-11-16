@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="docs/images/sdo-game.png" alt="SDO Omics Game logo" width="200">
+  <img src="docs/images/sdo-game.png" alt="SDO Game logo" width="200">
 
   <h1>SDO Omics Game</h1>
 
