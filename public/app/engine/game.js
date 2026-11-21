@@ -6,6 +6,15 @@ const HEROES = window.OMICS_CHARACTERS || [];
 const NPCS = window.OMICS_NPCS || {};
 const CONCEPTS = window.OMICS_CONCEPTS || {};
 
+// The shipped quiz objects hold SHA-256 fingerprints instead of explicit
+// correct indices. This is a usability-preserving deterrent, not trusted grading.
+function quizAnswerIndex(question){
+  const verifier = window.OMICS_QUIZ_HASH;
+  if(!verifier) throw new Error('Quiz fingerprint verifier was not loaded.');
+  return verifier.correctIndex(question);
+}
+
+
 const $ = id => document.getElementById(id);
 const canvas = $('canvas');
 const ctx = canvas.getContext('2d');
@@ -959,7 +968,7 @@ window.answerCaseDecision = function(clueId, index){
   const caseCfg = currentCaseConfig();
   const clue = caseClueById(clueId, caseCfg);
   if(!caseCfg || !clue || !clue.decision) return;
-  const ok = Number(index) === Number(clue.decision.correct);
+  const ok = Number(index) === Number(quizAnswerIndex(clue.decision));
   const progress = loadCaseProgress(caseCfg.id);
   progress.decisions = progress.decisions || {};
   progress.decisions[clue.id] = { index:Number(index), correct:ok, answeredAt:new Date().toISOString() };
@@ -7151,22 +7160,22 @@ window.answerFinalExamQuestion = function(displayIndex){
   if(!q) return;
   finalExamState.locked = true;
   const pickedIndex = activeChoiceOrder[displayIndex] ?? displayIndex;
-  const ok = pickedIndex === q.correct;
+  const ok = pickedIndex === quizAnswerIndex(q);
   if(ok){
     finalExamState.correct += 1;
     awardAcademyPoints(`${activeLessonId}:final:${idx}`, 10);
   } else {
     finalExamState.wrong += 1;
   }
-  finalExamState.answers[idx] = {questionIndex: idx, pickedIndex, correctIndex: q.correct, ok};
+  finalExamState.answers[idx] = {questionIndex: idx, pickedIndex, correctIndex: quizAnswerIndex(q), ok};
   saveProgressEvent(ok ? 'final_exam_answer_correct' : 'final_exam_answer_wrong', {
     lessonId: activeLessonId,
     questionIndex: idx,
     prompt: q.prompt,
     pickedIndex,
     pickedAnswer: q.choices[pickedIndex],
-    correctIndex: q.correct,
-    correctAnswer: q.choices[q.correct],
+    correctIndex: quizAnswerIndex(q),
+    correctAnswer: q.choices[quizAnswerIndex(q)],
     correctSoFar: finalExamState.correct,
     wrongSoFar: finalExamState.wrong
   });
@@ -7187,7 +7196,7 @@ function renderFinalExamAnswered(q, pickedIndex, ok){
   const idx = finalExamState.questionIndex;
   const options = activeChoiceOrder.map((choiceIndex, displayIndex)=>{
     const isPicked = choiceIndex === pickedIndex;
-    const isCorrect = choiceIndex === q.correct;
+    const isCorrect = choiceIndex === quizAnswerIndex(q);
     const cls = isCorrect ? ' correct' : (isPicked ? ' wrong' : ' muted');
     const marker = isCorrect ? '✓' : (isPicked ? '✕' : String.fromCharCode(65+displayIndex));
     return `<button class="finalExamChoice answered${cls}" disabled><span>${marker}</span>${escapeHtml(q.choices[choiceIndex])}</button>`;
@@ -7198,7 +7207,7 @@ function renderFinalExamAnswered(q, pickedIndex, ok){
       ${finalExamProgressHtml(finalExamState.correct, finalExamState.wrong, total, idx+1)}
       <div class="finalExamFeedback ${ok ? 'good' : 'bad'}">
         <b>${ok ? 'Correct.' : 'Not this time.'}</b>
-        <span>${ok ? '+10 Academy Points.' : `Correct answer: ${escapeHtml(q.choices[q.correct])}`}</span>
+        <span>${ok ? '+10 Academy Points.' : `Correct answer: ${escapeHtml(q.choices[quizAnswerIndex(q)])}`}</span>
         <small>${escapeHtml(q.hint || 'Use the evidence map to reason through the next question.')}</small>
       </div>
       <h3>${escapeHtml(q.prompt)}</h3>
@@ -7592,7 +7601,7 @@ function buildChoiceOrder(q, questionIndex = activeQuestionIndex, salt = ''){
   const order = Array.from({length:n}, (_,i)=>i);
   if(n <= 1) return order;
 
-  const correctIndex = Number(q.correct);
+  const correctIndex = Number(quizAnswerIndex(q));
   const seedText = [
     activeLessonId || '',
     Number(questionIndex || 0),
@@ -7873,15 +7882,15 @@ window.answerLessonQuestion = function(i){
   const lesson = lessonForId(activeLessonId);
   const q = lesson.questions[activeQuestionIndex] || lesson.questions[0];
   const pickedIndex = activeChoiceOrder[i] ?? i;
-  const ok = pickedIndex === q.correct;
+  const ok = pickedIndex === quizAnswerIndex(q);
   saveProgressEvent(ok ? 'quiz_answer_correct' : 'quiz_answer_wrong', {
     lessonId: activeLessonId,
     questionIndex: activeQuestionIndex,
     prompt: q.prompt,
     pickedIndex,
     pickedAnswer: q.choices[pickedIndex],
-    correctIndex: q.correct,
-    correctAnswer: q.choices[q.correct],
+    correctIndex: quizAnswerIndex(q),
+    correctAnswer: q.choices[quizAnswerIndex(q)],
     hint: q.hint || CONCEPTS[lesson.concept]?.hint || null
   });
   const answerKey = `${activeLessonId}:${activeQuestionIndex}`;

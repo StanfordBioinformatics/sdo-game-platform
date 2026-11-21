@@ -9,7 +9,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "Trust one plot by itself",
       "Ignore sample labels"
     ],
-    "correct": 0,
+    "answerSalt": "4199194f96e76850f119c6a9aeed8801",
+    "answerHash": "2ef396b8eec9fde0539f8dbf88994a3450a40cc22a4066ddb4db3c894ba96df6",
     "hint": "One plot is a clue, not the whole story."
   },
   "heatmap": {
@@ -21,7 +22,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "Prove causation automatically",
       "Replace statistics completely"
     ],
-    "correct": 0,
+    "answerSalt": "bf0fcc89012bb923342b6d350d8190da",
+    "answerHash": "2a6abc1fc707ec24d63afc5b9fb59e88ac358f718d9d8579576085804ba2e87f",
     "hint": "Look for color blocks and group structure."
   },
   "umap": {
@@ -33,7 +35,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "One gene pathway",
       "One hospital"
     ],
-    "correct": 0,
+    "answerSalt": "b0894af4059185204d3ea0cd8b20ee32",
+    "answerHash": "fa4b8ff93d7ae0c7199ab1b06ef9003b869adcf1e08405212e41df32e71aee79",
     "hint": "UMAP places many cells into neighborhoods."
   },
   "clustering": {
@@ -45,7 +48,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "Guess from the color alone",
       "Ignore metadata"
     ],
-    "correct": 0,
+    "answerSalt": "cab2845787b2836ce7263dc494d7cdff",
+    "answerHash": "bf4570abf44aaec1f2de44068964f96c543e54ab6633d8c055e5eeb22bb317bb",
     "hint": "Clusters need interpretation."
   },
   "pca": {
@@ -57,7 +61,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "A guaranteed biological discovery",
       "A volcano plot hit"
     ],
-    "correct": 0,
+    "answerSalt": "a3bffc56d1ae1e43f1f29faa7285d693",
+    "answerHash": "9f5c937aa729ae20ac7647c7b8baf6be27ea5fc440dd2e1ababcea8f05fd5e0f",
     "hint": "PCA is a great QC lens."
   },
   "batch": {
@@ -69,7 +74,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "To make files larger",
       "To hide sample labels"
     ],
-    "correct": 0,
+    "answerSalt": "dfad3dc410cd49f7f4abdb4255cc5379",
+    "answerHash": "0b7d9209d997514bd06abd70c34509d4689b7da501e41d9a1b98e320161af1a1",
     "hint": "Metadata explains suspicious patterns."
   },
   "volcano": {
@@ -81,7 +87,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "Only centered genes",
       "Only the lowest points"
     ],
-    "correct": 0,
+    "answerSalt": "068f1c2aea4a31c63b05ec6022808fb4",
+    "answerHash": "568b0c576d9cee0ddcd04c49af0a088433d8bf1915e5f99cf00be7e22b70fad8",
     "hint": "Look for magnitude plus evidence."
   },
   "fdr": {
@@ -93,7 +100,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "Because plots need more colors",
       "Because genes are too small"
     ],
-    "correct": 0,
+    "answerSalt": "8477c1c5d78eb7f6f25cc7e358dd4569",
+    "answerHash": "d3a7e05de89ef169e42c00da52a1138007a88727b5166126d50a0db0bc152ef0",
     "hint": "Many tests inflate false positives."
   },
   "correlation": {
@@ -105,7 +113,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "One variable deletes the other",
       "No relationship"
     ],
-    "correct": 0,
+    "answerSalt": "fc12e1dd2ddc3f34e705b329fe6e4f43",
+    "answerHash": "3d727b43fd353e6238fb47bb77a7d28bd4e8c720777c4d3f3c91a566e8455d3b",
     "hint": "Positive correlation means same direction."
   },
   "summary": {
@@ -117,7 +126,8 @@ window.OMICS_SHARED_CONCEPTS = {
       "Trust one plot blindly",
       "Ignore patient context"
     ],
-    "correct": 0,
+    "answerSalt": "a262539afb73fdf4b2bab9a078d1b6ba",
+    "answerHash": "efb51e9885e2f8dd2f153e251cdfac7e9960771c1f5e0b505aa1263841860e17",
     "hint": "One plot is never the whole story."
   }
 };

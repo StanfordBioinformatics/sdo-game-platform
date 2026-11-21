@@ -15,4 +15,6 @@
 The old unauthenticated fallback stored survey completion markers but not the answer payloads. The local adapter explicitly stores the original survey answers and validates required items. It also distinguishes gameplay completion from terminal completion that includes both surveys.
 
 ## Provenance
-`provenance.json` records selected relative source paths, SHA-256 digests and adaptation descriptions without the owner's original absolute filesystem path. The lesson/questionnaire projection hash can detect unintentional content edits. `media-manifest.json` lists the copied images/audio and hashes. Neither file is a security certification or a substitute for licensing approval.
+`provenance.json` records selected original source paths, SHA-256 digests, the original and patched curriculum fingerprints, and adaptation descriptions without the owner's original absolute filesystem path. The lesson/questionnaire projection hash can detect unintentional content edits. `media-manifest.json` lists the copied images/audio and hashes. Neither file is a security certification or a substitute for licensing approval.
+
+The supplied quiz fingerprints only obscure the literal answer-index fields; the local score is still untrusted. See [Quiz answer hardening](quiz-answer-hardening.md).

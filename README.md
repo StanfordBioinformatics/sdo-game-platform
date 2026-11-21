@@ -29,7 +29,7 @@ Progress, full survey answers and bounded quiz activity stay in this browser. **
 
 ## Guides
 
-[Quick start](docs/quick-start.md) · [Learners](docs/learner-guide.md) · [Authors](docs/authoring.md) · [Architecture](docs/architecture.md) · [Images and music](docs/assets.md) · [Surveys/storage](docs/storage.md) · [Testing](docs/testing.md) · [Reviewers](docs/reviewer-guide.md) · [Research alignment](docs/paper-alignment.md) · [Security](docs/security.md) · [Publication](docs/publication.md) · [Optional cloud hosting](docs/cloud-hosting.md)
+[Quick start](docs/quick-start.md) · [Learners](docs/learner-guide.md) · [Authors](docs/authoring.md) · [Architecture](docs/architecture.md) · [Images and music](docs/assets.md) · [Surveys/storage](docs/storage.md) · [Testing](docs/testing.md) · [Reviewers](docs/reviewer-guide.md) · [Research alignment](docs/paper-alignment.md) · [Security](docs/security.md) · [Quiz hardening](docs/quiz-answer-hardening.md) · [Publication](docs/publication.md) · [Optional cloud hosting](docs/cloud-hosting.md)
 
 The running game also links to the local HTML documentation. The original shared renderer remains shared code; only Story 1 content modules/media are loaded. English presentation is included; no font files or translation services are copied.
 

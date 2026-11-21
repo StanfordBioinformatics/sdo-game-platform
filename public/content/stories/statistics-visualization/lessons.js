@@ -43,7 +43,8 @@ window.OMICS_LESSON_MODULES = {
           "Ask the data question",
           "Choose the brightest colors"
         ],
-        "correct": 1,
+        "answerSalt": "15fefb26732152b6059b14d126408d34",
+        "answerHash": "2d85c4369a6877010a15538de6395f86ea506a02555208e03c80f9ddc276d71a",
         "hint": "The question comes first."
       },
       {
@@ -53,7 +54,8 @@ window.OMICS_LESSON_MODULES = {
           "Hide unusual values",
           "Skip labels and units"
         ],
-        "correct": 0,
+        "answerSalt": "4c15b8db7c46a4cb591d4b8660250717",
+        "answerHash": "fc17df9ba61be916f2fdfc978c40b76f3a0ee889dd7a2c1de07201dc40b7c53f",
         "hint": "A graph should make useful patterns easier to see."
       },
       {
@@ -63,7 +65,8 @@ window.OMICS_LESSON_MODULES = {
           "Only the colors",
           "Labels, units, and context"
         ],
-        "correct": 2,
+        "answerSalt": "e5c67e0452155c0d63350ba0e432aef0",
+        "answerHash": "a66d9b1c4138b09c08571825d27aa55923708549753c4aaa0c3091aa6e956bca",
         "hint": "Evidence needs labels, units, and context."
       }
     ]
@@ -121,7 +124,8 @@ window.OMICS_LESSON_MODULES = {
           "Sum divided by count",
           "Most common value"
         ],
-        "correct": 1,
+        "answerSalt": "2a9d363f3396ea7a3d024fe1e9e380ed",
+        "answerHash": "81866b52046547ec59162fd7d7d0d36e9e1480da3c067263be642679067c52f5",
         "hint": "Add the values, then divide by how many values there are."
       },
       {
@@ -131,7 +135,8 @@ window.OMICS_LESSON_MODULES = {
           "It measures color",
           "It resists one spike"
         ],
-        "correct": 2,
+        "answerSalt": "c49433f4b635399bb4b211a115a30654",
+        "answerHash": "053efd77f9cdf02a02c343932cf2b163086f1142bdc5d50006b97c97d0fa0358",
         "hint": "The median stays near the middle after sorting."
       },
       {
@@ -141,7 +146,8 @@ window.OMICS_LESSON_MODULES = {
           "6",
           "5.83"
         ],
-        "correct": 0,
+        "answerSalt": "93512be2c9eab0b884f17eb69c52f6b7",
+        "answerHash": "6972db0f44093290563ed0ac72abca45046fc9c310a9a9a556533303336f545a",
         "hint": "The mode is the value that appears most often."
       },
       {
@@ -151,7 +157,8 @@ window.OMICS_LESSON_MODULES = {
           "Mode",
           "Range"
         ],
-        "correct": 1,
+        "answerSalt": "978477501a7aca748f97f035ab439946",
+        "answerHash": "2788b1aac79e5ec0e821b585eee6ceee55e374ffc5653deb5c4be0bcca2737e3",
         "hint": "Mode means most common."
       }
     ]
@@ -203,7 +210,8 @@ window.OMICS_LESSON_MODULES = {
           "Mean",
           "Mode"
         ],
-        "correct": 1,
+        "answerSalt": "82d7555e2b83f7b68ca6d7959d0733cc",
+        "answerHash": "612ea58166a9245547c2d0ef275bf255d6b7633768c4a1ae58af5a31f001b4ed",
         "hint": "The mean uses every value, so extreme values can pull it."
       },
       {
@@ -213,7 +221,8 @@ window.OMICS_LESSON_MODULES = {
           "No spread",
           "A missing title"
         ],
-        "correct": 0,
+        "answerSalt": "080b2bf2fffcb187499d78c2bf912449",
+        "answerHash": "f0ab6127440f8c51d1f4be166baeec59aab2c5717254c67df7c45b95c74ec35d",
         "hint": "Outliers and skew can pull the mean away from the median."
       },
       {
@@ -223,7 +232,8 @@ window.OMICS_LESSON_MODULES = {
           "Copied to all samples",
           "Checked for quality"
         ],
-        "correct": 2,
+        "answerSalt": "ceee74b6278937cfe11171768812cfe2",
+        "answerHash": "9a595a6be47078744c51ea4390515457f80f0bfa717df21ee9a35835c1caf464",
         "hint": "Investigate strange readings before trusting or deleting them."
       }
     ]
@@ -279,7 +289,8 @@ window.OMICS_LESSON_MODULES = {
           "Spread around the mean",
           "Sample name"
         ],
-        "correct": 1,
+        "answerSalt": "6c316c50c3d04186142e23dea010786d",
+        "answerHash": "ac9d56ec000bfadfeb76dc1eb3b3dc5e5afbbfadadf100641151e38e581d9ef6",
         "hint": "Standard deviation measures typical distance from the mean."
       },
       {
@@ -289,7 +300,8 @@ window.OMICS_LESSON_MODULES = {
           "They are equal",
           "[0, 100, 200]"
         ],
-        "correct": 2,
+        "answerSalt": "27481de4807fb8db5154457e6acc1eaf",
+        "answerHash": "2b742444c4d11298f7641de509cdab6902a4844267465f325ad7705e2ee58615",
         "hint": "The set with values farther from 100 has the larger spread."
       },
       {
@@ -299,7 +311,8 @@ window.OMICS_LESSON_MODULES = {
           "Raw value label",
           "Most common category"
         ],
-        "correct": 0,
+        "answerSalt": "eba7ca9f9237eba4a8cc8b570cade26e",
+        "answerHash": "976b51b7a0e36f3b0090b4a8c38138809f22f93ebe1839fe5addcaadb83c8d14",
         "hint": "A z-score counts how many standard deviations away a value is."
       },
       {
@@ -309,7 +322,8 @@ window.OMICS_LESSON_MODULES = {
           "Find the mode",
           "Remove labels"
         ],
-        "correct": 0,
+        "answerSalt": "100eddbfcadceb438466ece49ead393c",
+        "answerHash": "21019c76c64197639ed30608208cdc6724b72b4344fb70bf3b4aaac6148481a6",
         "hint": "Squaring prevents negative and positive distances from canceling."
       }
     ]
@@ -362,7 +376,8 @@ window.OMICS_LESSON_MODULES = {
           "They have the same unit",
           "It removes every outlier"
         ],
-        "correct": 0,
+        "answerSalt": "9773e53cfb317a422b1c54fa4547dd13",
+        "answerHash": "64b3535805684b44008f1775834a0d68d80d1132e27b306d8eb2753a1c99a65b",
         "hint": "Normalization helps compare values that use different units or ranges."
       },
       {
@@ -372,7 +387,8 @@ window.OMICS_LESSON_MODULES = {
           "0",
           "1"
         ],
-        "correct": 1,
+        "answerSalt": "511ce87958149d2b09902d6c0f33e7af",
+        "answerHash": "67baab6da70c3e5386b5b3b1b9ce8ae943897aa066e152d919254149409413b1",
         "hint": "The smallest value maps to 0."
       },
       {
@@ -382,7 +398,8 @@ window.OMICS_LESSON_MODULES = {
           "40, 55, 70",
           "0, 0.5, 1"
         ],
-        "correct": 2,
+        "answerSalt": "da2417738786b383de70cfa4754349c1",
+        "answerHash": "9a60c72d25f219bfda6b5e77924bf3358120a314a2c4e0dbd60e3b51ddcce995",
         "hint": "40 is the minimum, 70 is the maximum, and 55 is halfway."
       }
     ]
@@ -439,7 +456,8 @@ window.OMICS_LESSON_MODULES = {
           "Comparing variable pairs",
           "Counting rows only"
         ],
-        "correct": 1,
+        "answerSalt": "6e73f7750554855ad2d6bff7baf8d9a8",
+        "answerHash": "60087ccfccf1a88c5689ea4da53517684891548d5d687c97e2c365edbc35901b",
         "hint": "A correlation matrix compares variables with each other."
       },
       {
@@ -449,7 +467,8 @@ window.OMICS_LESSON_MODULES = {
           "Patient IDs",
           "Relationship scores"
         ],
-        "correct": 2,
+        "answerSalt": "848d52e17fbf2dffefd84ed38db2958d",
+        "answerHash": "42efe2ce423875c046e3ad9a9fe6512fcd9bfc3826af7eadcc983c634de7ae7c",
         "hint": "Correlation values describe relationship strength and direction."
       },
       {
@@ -459,7 +478,8 @@ window.OMICS_LESSON_MODULES = {
           "All variables are unrelated",
           "The legend is missing"
         ],
-        "correct": 0,
+        "answerSalt": "5ea86ae5d14daf65a0ab64dfa0061be9",
+        "answerHash": "cd8919686816b6b148a1426289266c504ed8ea8d08205a3bf6c7fb656731bcff",
         "hint": "Each variable is perfectly correlated with itself."
       },
       {
@@ -469,7 +489,8 @@ window.OMICS_LESSON_MODULES = {
           "Yes, always",
           "Only if the cell is red"
         ],
-        "correct": 0,
+        "answerSalt": "75a87242dc200564055cde61e3d69e63",
+        "answerHash": "e304441f53cc20fb25f183d6fc560d83a523e142fc3e95cabea22151d5cacad3",
         "hint": "Correlation shows association, not proof of cause."
       }
     ]
@@ -522,7 +543,8 @@ window.OMICS_LESSON_MODULES = {
           "P-values only",
           "Hospitals"
         ],
-        "correct": 0,
+        "answerSalt": "cdef32c641b0ff915341992fd6d16eb6",
+        "answerHash": "3605eb5edc2c7b7f272b5294c088899d159718fcfa482e3bc9829c20bfedcfaa",
         "hint": "Rows commonly list genes or features."
       },
       {
@@ -532,7 +554,8 @@ window.OMICS_LESSON_MODULES = {
           "Final answers",
           "Samples or conditions"
         ],
-        "correct": 2,
+        "answerSalt": "4beb5d5b5408a3b7a374f15b765ed9bb",
+        "answerHash": "777a8eab15ad7dccafdb497a9b1bf30c2a787ae4a9f9df84ebec88dac949c2a4",
         "hint": "Columns are often samples, patients, treatments, or conditions."
       },
       {
@@ -542,7 +565,8 @@ window.OMICS_LESSON_MODULES = {
           "A pattern to investigate",
           "Ignore metadata"
         ],
-        "correct": 1,
+        "answerSalt": "679e5ed77846cc978942613b3f31a8ea",
+        "answerHash": "0b7c8c92e06490d2f028fe85b8f91d44e8106c9495e02087a8d8f68c8ddecc28",
         "hint": "Heatmap blocks are clues that need labels, metadata, and follow-up checks."
       }
     ]
@@ -594,7 +618,8 @@ window.OMICS_LESSON_MODULES = {
           "One cell",
           "One p-value"
         ],
-        "correct": 1,
+        "answerSalt": "ae8924c0907b1a8af726cf3d2c65d264",
+        "answerHash": "873f2eb73cb6b2d30eb0eb6ac3c69906eca69c5c6e23ad8f8f497ee320a31166",
         "hint": "Single-cell plots usually draw one dot per cell."
       },
       {
@@ -604,7 +629,8 @@ window.OMICS_LESSON_MODULES = {
           "Bigger labels",
           "Higher p-values"
         ],
-        "correct": 0,
+        "answerSalt": "80fa87cead1a9d7fe01a30d6fe7cb3a5",
+        "answerHash": "68070a484f0ec33fa49c970d0c73e74cf3dd386ec8fb74947a253b8e577a01be",
         "hint": "Nearby dots tend to have similar measured profiles."
       },
       {
@@ -614,7 +640,8 @@ window.OMICS_LESSON_MODULES = {
           "UMAP-1 value",
           "Marker evidence"
         ],
-        "correct": 2,
+        "answerSalt": "95224ca23421e913a843a3bc812cd15e",
+        "answerHash": "92a280fbec516b4977e26b561ef214e13653efabbe1f9e600df405310680e1ed",
         "hint": "Cluster names need marker genes and biological context."
       }
     ]
@@ -662,7 +689,8 @@ window.OMICS_LESSON_MODULES = {
           "New subtype",
           "No pattern"
         ],
-        "correct": 0,
+        "answerSalt": "66fc6fd1e4c75d2e107dbdd702b4782f",
+        "answerHash": "6c06233b4f22b96a2a68bf1bd29198d502f4c4daaeeca83624dd81e710074f8f",
         "hint": "A sequencing-day pattern may be technical rather than biological."
       },
       {
@@ -672,7 +700,8 @@ window.OMICS_LESSON_MODULES = {
           "Create more PCs",
           "Explain patterns"
         ],
-        "correct": 2,
+        "answerSalt": "1310b1de0c96bdbc312a8e4ccfc6de03",
+        "answerHash": "5af04ffe0a500298df6702796f7932feb30248dd138524e5aaf6319f40836ecc",
         "hint": "Metadata can reveal whether PCA patterns match biology or technical factors."
       },
       {
@@ -682,7 +711,8 @@ window.OMICS_LESSON_MODULES = {
           "Major variation",
           "Only cluster labels"
         ],
-        "correct": 1,
+        "answerSalt": "a85c6336395b48ab5ad734b61306d7e5",
+        "answerHash": "f01849e5423c9be66ddaeb19f4836b06f3313b15eb97075504b1a908d8a911da",
         "hint": "PCA summarizes big directions of variation in the data."
       }
     ]
@@ -743,7 +773,8 @@ window.OMICS_LESSON_MODULES = {
           "One gene",
           "One color key"
         ],
-        "correct": 1,
+        "answerSalt": "8fcc33f9baba2aaefef97ca13340ebe2",
+        "answerHash": "6d292efeb1cbcf748b1b075001281edf914086cb52e8c427b3cc00f871f373c9",
         "hint": "Volcano plots usually place one gene per dot."
       },
       {
@@ -753,7 +784,8 @@ window.OMICS_LESSON_MODULES = {
           "Sample count",
           "log2 fold-change"
         ],
-        "correct": 2,
+        "answerSalt": "167b655cedaf247cab5f3e1ab8f5b819",
+        "answerHash": "34858a6b48b847a44df076d62a6dc92104a2fb795a7802c49d4a52a1f3e98b12",
         "hint": "The x-axis shows direction and size of change."
       },
       {
@@ -763,7 +795,8 @@ window.OMICS_LESSON_MODULES = {
           "Rotate axes",
           "Count rows"
         ],
-        "correct": 0,
+        "answerSalt": "d9bbdd2a2183e94b7c97b46438b7b914",
+        "answerHash": "3d7527bc29030c0248c92788b551f31050947e65771010c66ad19d1d51f69eac",
         "hint": "FDR helps control false discoveries when many genes are tested."
       },
       {
@@ -773,7 +806,8 @@ window.OMICS_LESSON_MODULES = {
           "Far from center and high",
           "Lowest only"
         ],
-        "correct": 1,
+        "answerSalt": "e5f572b4f00b2fc4161eebf728abd4e6",
+        "answerHash": "a0ca023692b540b1bd47f02dbc009e0dee69eb1207cff7b6a2b3a31b09d28209",
         "hint": "Strong candidates have large change and strong statistical evidence."
       }
     ]
@@ -831,7 +865,8 @@ window.OMICS_LESSON_MODULES = {
           "Median",
           "Maximum"
         ],
-        "correct": 1,
+        "answerSalt": "972f2e3c7a107d6773df7dbb9769b5d8",
+        "answerHash": "f084255f0b7909918cb8b462db39c3dab16bc82f02b8f24ee25cc457aee6abc2",
         "hint": "The median is less affected by one extreme value."
       },
       {
@@ -841,7 +876,8 @@ window.OMICS_LESSON_MODULES = {
           "Mode only",
           "Column name"
         ],
-        "correct": 0,
+        "answerSalt": "12cbda11de6ffd8e2d5f931380b415dd",
+        "answerHash": "72b6288a7c07983590857b38eec73157081aa54c1f5cbdf5e23a629582509581",
         "hint": "Standard deviation describes spread around the mean."
       },
       {
@@ -851,7 +887,8 @@ window.OMICS_LESSON_MODULES = {
           "Ignoring units",
           "Normalizing values"
         ],
-        "correct": 2,
+        "answerSalt": "2b8458f4c00229ebe28e23edfa066e46",
+        "answerHash": "83c49acb261a600966081bef3cfb643267072303aabbd5c51f0541a268cb0e6d",
         "hint": "Different units and ranges often need normalization or scaling."
       },
       {
@@ -861,7 +898,8 @@ window.OMICS_LESSON_MODULES = {
           "Prove causation",
           "Become genes"
         ],
-        "correct": 0,
+        "answerSalt": "536124105f295540f3eb9259adbdd30e",
+        "answerHash": "3efabb84e8a9f4a8fe587c60558d814fef39e8e9a5dc27fa64939b365377c8cd",
         "hint": "Correlation means association, not automatic cause."
       },
       {
@@ -871,7 +909,8 @@ window.OMICS_LESSON_MODULES = {
           "Normalization and metadata",
           "No labels"
         ],
-        "correct": 1,
+        "answerSalt": "96058ff4b4e5c39477eff6106bbdfb02",
+        "answerHash": "a6ec7066c35459f908b186cb64d66e44d3736cd80f605e20fb6e2aa373417b00",
         "hint": "Heatmaps need color keys, normalization, labels, and metadata."
       },
       {
@@ -881,7 +920,8 @@ window.OMICS_LESSON_MODULES = {
           "Ignore the plot",
           "Batch effects"
         ],
-        "correct": 2,
+        "answerSalt": "5c6f9944b3c21f855bf89b724f45eeb9",
+        "answerHash": "7e6030687ab4ff8da6000b6cf8f4ddca4a055666c9c5b7bf23df86d50e9ea646",
         "hint": "Sequencing day can indicate a batch effect."
       },
       {
@@ -891,7 +931,8 @@ window.OMICS_LESSON_MODULES = {
           "Longest label",
           "Multiple checks agree"
         ],
-        "correct": 2,
+        "answerSalt": "56a7ec33a60c0b00ee274bac30a8d54c",
+        "answerHash": "a1ca3fca5eafbbe36a3c6bae09c19860fddf5cbb1a7ceee6aacae6e491fc70e5",
         "hint": "The strongest story is supported by multiple checks."
       }
     ]

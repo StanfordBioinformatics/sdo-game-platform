@@ -395,7 +395,7 @@
       "sha256": "430cd38f3d64fec3dd022b2d34de32563c098d9fece0b251dd478da483e0bf3d"
     }
   ],
-  "curriculumSha256": "eadd1cc939ec395c2108227836fd3a86d1facc5b264633af2b7d772db231a23b",
+  "curriculumSha256": "eaee972771edcda0de2ee1177799e8bc2bf6e9cdb5676e8265d945263d953770",
   "lessonIds": [
     "rafiq_start",
     "lina_central_tendency",
@@ -429,7 +429,8 @@
     "Survey source URLs and certificate enrollment link removed.",
     "Canonical English presentation, system fonts only.",
     "Media metadata normalized; rendered pixels/audio frames are not re-encoded.",
-    "No claim of exact evaluated intervention version without owner comparison."
+    "No claim of exact evaluated intervention version without owner comparison.",
+    "2026-11-21: source quiz indices replaced by salted client-side SHA-256 fingerprints; original plain-answer source baselines remain identified in sourceFiles. This does not provide trusted grading."
   ],
   "enginePatches": [
     "authEnabled",
@@ -470,7 +471,9 @@
     "HERO_WALK_INFO filter",
     "HERO_MENU_ORDER",
     "buildTeacherCinematic content filter",
-    "getRichScaffoldDeck content filter"
+    "getRichScaffoldDeck content filter",
+    "quizAnswerIndex",
+    "OMICS_QUIZ_HASH client verifier"
   ],
   "surveyPatches": [
     "authToken",
@@ -524,5 +527,20 @@
     "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/mira.png",
     "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/mira.png",
     "Dropped unused missing optional art field: assets/scene_art/shop_overlays/mira.png"
-  ]
+  ],
+  "originalCurriculumSha256": "eadd1cc939ec395c2108227836fd3a86d1facc5b264633af2b7d772db231a23b",
+  "quizAnswerHardening": {
+    "date": "2026-11-21",
+    "algorithm": "SHA-256(salt + NUL + exact prompt + NUL + exact correct choice)",
+    "indexCount": 41,
+    "additionalConceptCount": 10,
+    "purpose": "Hide literal numeric answer indices from casual source browsing; not secure grading or authentication",
+    "sourceFilesAreBaseline": true,
+    "currentFileHashes": {
+      "public/content/shared/concepts.js": "58b8bb1649358d75ce1fbbb17c88961029eb2fa945c43e4894627e73bc6b593d",
+      "public/content/stories/statistics-visualization/lessons.js": "34f128939fc46d5545f89b3df091758fe118bfb9f3d2cc9e192725c7cfba2eca",
+      "public/app/engine/game.js": "4e79518d5aacaae519d610737ee639151d3d23ad94f8ba79f5bc066d8b34a4c9",
+      "public/app/engine/quizHash.js": "90246e7e4370d6450809aa2d79549ded8bde888898c196c7914678bb3bb031c0"
+    }
+  }
 }
