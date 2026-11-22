@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Testing and known limits</title><style>body{font:17px/1.65 system-ui,sans-serif;max-width:940px;padding:28px;margin:auto;color:#172554;background:#fff}nav{font-size:13px;display:flex;flex-wrap:wrap;gap:12px;border-bottom:1px solid #cbd5e1;padding-bottom:18px}a{color:#1d4ed8}h1{line-height:1.2}pre{background:#f1f5f9;padding:16px;overflow:auto}code{font-size:14px}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #cbd5e1}p{max-width:85ch}</style><nav><a href="index.html">SDO Game Platform</a> <a href="quick-start.html">Quick start</a> <a href="learner-guide.html">Learner guide</a> <a href="architecture.html">Architecture and source boundaries</a> <a href="authoring.html">Editing lessons, quizzes and stories</a> <a href="assets.html">Images, sprites and music</a> <a href="storage.html">Surveys and local saving</a> <a href="security.html">Privacy and security boundaries</a> <a href="cloud-hosting.html">Optional cloud hosting</a> <a href="reviewer-guide.html">Reviewer and tester checklist</a> <a href="paper-alignment.html">Research alignment</a> <a href="publication.html">Private repository and public release</a> <a href="testing.html">Testing and known limits</a></nav><main><h1>Testing and known limits</h1>
+<h2>Node checks</h2>
+<p><code>npm run check</code> runs syntax checks, content/local-state/server tests and a bounded release audit. It does not call GCP or modify your source repository. Temporary test resources use resolved filesystem paths to support repeatable local testing.</p>
+<p><code>npm run verify</code> checks the distribution checksums. A changed file means intentional edits or unexpected modification; do not assume corruption without reviewing the change. After deliberate source changes, use the manifest refresh workflow, not hand-edited hashes.</p>
+<h2>Original UI browser smoke test</h2>
+<p>This optional dependency is only for testing, not for running the game:</p>
+<pre><code class="language-bash">python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-browser.txt
+.venv/bin/python -m playwright install chromium
+.venv/bin/python scripts/browser-smoke.py
+</code></pre>
+<p>The script creates a local server on a free port, checks selector/pre-survey/intro, local persistence, runtime requests and basic layout, then shuts it down. It does not use production credentials or real participant records. Test browser data is temporary. Screenshots/reports are excluded from distribution and Git.</p>
+<p>The full 11-lesson manual walkthrough and audio listening test are still required. The smoke test does not prove that every teacher can be reached or every optional mini-game works on every device.</p>
+<h2>Evidence distinctions</h2>
+<p>Automated checks validate core content, storage, server behavior and file integrity. They are not a substitute for the full browser walkthrough, audio inspection or verification that the curriculum corresponds to a particular study version.</p>
+</main></html>

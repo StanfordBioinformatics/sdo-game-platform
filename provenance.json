@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "edition": "original-story1-local-ui",
+  "sourceFiles": [
+    {
+      "path": "public/content/shared/concepts.js",
+      "sha256": "db0bca3dc0894f7fdc73436fee124871e4b14eca1990c47857f60376dd601cc5"
+    },
+    {
+      "path": "public/content/shared/npcs.js",
+      "sha256": "684a9cbf6fbef481bfa2d8a5891ce08ec124effe31d2503fbaa10ad5c2e1bacc"
+    },
+    {
+      "path": "public/content/heroes/sinbad.js",
+      "sha256": "573d8d62b2efc49d6e093d99a86b4b652f90eb84b3a4adfbc20c77d9afa81d28"
+    },
+    {
+      "path": "public/content/heroes/leila_dunes.js",
+      "sha256": "46f9ec715c710fa17e9db582c90a9b96cf24c95b1daeca7b63ff0046715a334c"
+    },
+    {
+      "path": "public/content/stories/statistics-visualization/npcs.js",
+      "sha256": "a1cc05145eda0d3c09207acc0ba21109997855a0ee0942532bc4fd05c3868417"
+    },
+    {
+      "path": "public/content/stories/statistics-visualization/lessons.js",
+      "sha256": "f53e9f0c4d9117ad701ecaf121db641226f3aa8a0369d9dae95f17c785222521"
+    },
+    {
+      "path": "public/content/stories/statistics-visualization/life-examples.js",
+      "sha256": "82c517c027513a3faa06fb0bd5b50885e117a13281afebd2c412d9da2fde2577"
+    },
+    {
+      "path": "public/content/stories/statistics-visualization/minigames.js",
+      "sha256": "72c934b1282ee7fe4c9599fcf22a4a8af1fdfe5441cbe6bdc5af67655fccf37f"
+    },
+    {
+      "path": "public/content/stories/statistics-visualization/story.js",
+      "sha256": "e05fc2b5f6d5028369172124281a57eee01e454f782ef01c58734b3e871d5f11"
+    },
+    {
+      "path": "public/app/engine/story4minigames.js",
+      "sha256": "2cae052bd512a2139a68fe4f64665365168a2a894c7b7051c37b306add30d136"
+    },
+    {
+      "path": "public/content/surveys/story1.js",
+      "sha256": "2dbb81c6bebf5a11caf2a502e5f384a604facd6ba15f3818270b03a0628d32fc"
+    },
+    {
+      "path": "public/app/engine/game.js",
+      "sha256": "9b5477182164ff5813f10d18416edb717e7a1f46106bb0d817aedcf656f2846d"
+    },
+    {
+      "path": "public/app/engine/surveyClient.js",
+      "sha256": "392121c643bd2810acbb8e5aa1df2556cd21621e0577614c5170c026048a9024"
+    },
+    {
+      "path": "public/content/content-loader.js",
+      "sha256": "daea2ce6583eb290826785eec09cb8f9699420d546f7e6576d8ca12f846e1629"
+    },
+    {
+      "path": "public/content/register.js",
+      "sha256": "adb314ce33abaa38cab3ba3df9d898fc7305fb68633da4121f0efb1e3425219f"
+    },
+    {
+      "path": "public/app/engine/miniCheckAnswersStandalone.js",
+      "sha256": "9130a1d8f9d635573bea336764da4efba427c9075511eeb3b285f455e230eac1"
+    },
+    {
+      "path": "public/styles.css",
+      "sha256": "fde3e1b16e3d2c65ebae6ca310bde8d073e4fe4e4c5659c19d2ca90108a67512"
+    },
+    {
+      "path": "public/game-tab.html",
+      "sha256": "e4a055a216be54dab76bb868ad55bab3f26525a0e27f7ffaa7e9f2489916cebf"
+    },
+    {
+      "path": "public/assets/audio/animals/camel.mp3",
+      "sha256": "3e5e40a66c6e7f28d4ffb1d0f1b00382087b41b77d31e1f9a1ecabca2018b836"
+    },
+    {
+      "path": "public/assets/audio/animals/elephant.mp3",
+      "sha256": "8e9fb90a730ecb6ce967b9ee726a7e296df6865e1572545b3346817ce12cbb3b"
+    },
+    {
+      "path": "public/assets/audio/animals/toucan_squawk.mp3",
+      "sha256": "3dfc2966a126058155b8f9f00f608f3b177cb22c674e659efcff336037ae7ee0"
+    },
+    {
+      "path": "public/assets/audio/dust_and_tumbleweeds.mp3",
+      "sha256": "2f1e03c0fc7647e7008d34d9b83b14d0d1ae334f0c1e4cc48e615413f8f49123"
+    },
+    {
+      "path": "public/assets/audio/sands_of_discovery.mp3",
+      "sha256": "763fe6dc21c6c5fe66a6636302f9291abdfeafd78d571ac5027e6773427a6dd6"
+    },
+    {
+      "path": "public/assets/audio/story1/guards.mp3",
+      "sha256": "e522d604d7e3a1b4523a0f9a07e7d82de7ddce6748a0913d0138fd457f4cf5b4"
+    },
+    {
+      "path": "public/assets/lesson-figures/mira_volcano_step1_compare_groups.png",
+      "sha256": "30ba997d7d5bbba3d65d3bc7f0047a54b95847a050046c71a7c617aa4e13a818"
+    },
+    {
+      "path": "public/assets/lesson-figures/mira_volcano_step8_candidates.png",
+      "sha256": "6ea0004f4dce562f701ae399cf4c4226d7831ea49068a9ee04f1b1765bc2d39b"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_00_why_pictures_matter.png",
+      "sha256": "26588ffab8c52f64acfaef13db12bbf232459347b9a30554786a3a383aa4f524"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_01_center_queue.png",
+      "sha256": "e6091edd9f0cbfe37e31bf376faa80e808806b9f576997c351f44146b8684f89"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_02_outlier_acrobat.png",
+      "sha256": "9c2ace0761db9f1d6d5f8804c05dd5559044e2ace1cda4816ac212b4277a40e1"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_03_spread_kite_kids.png",
+      "sha256": "c28a609ef8f23ec576643f90aed407206136803a3387a4b143b5d3e34029e430"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_04_same_cup_tea_taster.png",
+      "sha256": "8cf007dd46e6306dd762385f2b15be429549bc4c6eb577e1027f04d704624934"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_05_market_pair_twins.png",
+      "sha256": "e7f65de671c3ce6a329d15fbc736357fca94b29cddec9a3f314e959e4a573d8d"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_06_spice_heatmap_stall.png",
+      "sha256": "62c4b858e43ffa6d92999a5fdaf98e79101dc9b8fc8840d1b8e8a983ef976406"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_07_neighborhood_festival.png",
+      "sha256": "ed29859d02ca1dda8646067f095f1b2819eea63bb91502f12c2912feca6e35cd"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_08_community_potluck_pca.png",
+      "sha256": "0a2de4c516cdbfec9a08b6fdd1e75c79656b6e415dedb6b3d0dfa355404a36e4"
+    },
+    {
+      "path": "public/assets/life-examples/story1/life_example_09_festival_fireworks.png",
+      "sha256": "ba55145afcde84ea3fabf64bf95bd3a1bba55b583c37b948de88802faa7dd024"
+    },
+    {
+      "path": "public/assets/menu/highlights/story_feature_statistics.png",
+      "sha256": "6df131fc5a6d1bb92c6b35a31df02e729447f6c143608045ebf6d0864c8db9d7"
+    },
+    {
+      "path": "public/assets/menu/landing_intro_bg.png",
+      "sha256": "e6b7e7a640f62b7caa310308c4ed7f2e9f22b95c729b9c2725b0a8ead3bd8d62"
+    },
+    {
+      "path": "public/assets/menu/select_bg.png",
+      "sha256": "8da1e7706a094a5e574364f14e63de9e076199f37b810c1ca51def2d30e51d81"
+    },
+    {
+      "path": "public/assets/menu/stanford_data_ocean.png",
+      "sha256": "acba13632d14e587ddc603160316bc913b5cb0ae3d1c584bce8742b7ff69e154"
+    },
+    {
+      "path": "public/assets/menu/story_statistics.png",
+      "sha256": "3d762f7b76a5e9fb653968b582e3b231d2182bc096fe5f6336116c7e1ab1dd0b"
+    },
+    {
+      "path": "public/assets/portraits/leila_dunes.png",
+      "sha256": "99e0fd55ec1de2b446d0483837e4507220d659c119c451ef9887463e12635606"
+    },
+    {
+      "path": "public/assets/portraits/sinbad.png",
+      "sha256": "3e93f7d51c3b381db77fbe3edb6d54965877ed39e7d00e31d9a716f746c16d6c"
+    },
+    {
+      "path": "public/assets/portraits/teachers/basim.png",
+      "sha256": "3343c4ece62af69827f9d7451f33a46cb3952ca367ffbf30b22b466c44ba6a88"
+    },
+    {
+      "path": "public/assets/portraits/teachers/dalia.png",
+      "sha256": "205cd0f630ef915781d1bcfb631031be66b716645fcf5642bdb341bd06c11742"
+    },
+    {
+      "path": "public/assets/portraits/teachers/farid.png",
+      "sha256": "e6d1e6c4b8e5b5b9fdf7dad67afe2fecc18293913048759759139e92be493dad"
+    },
+    {
+      "path": "public/assets/portraits/teachers/idris_modal.png",
+      "sha256": "058acee7fa79c94090dbb12cb962779946ed5196bf274b8000c9e0a0c9d2dbd2"
+    },
+    {
+      "path": "public/assets/portraits/teachers/layla_story1.png",
+      "sha256": "620df4e80ce2611a31c05cb9aa07f2df8dbe95899bcf7fde33e533d4c31d07fe"
+    },
+    {
+      "path": "public/assets/portraits/teachers/mira.png",
+      "sha256": "0c0bfc779519afe45b39033a0539e2eed3770140fba540943404adb6f1069219"
+    },
+    {
+      "path": "public/assets/portraits/teachers/nuri.png",
+      "sha256": "01b664862dc7dead2752f98254817ea38a99bd9173267706cf04c10ac1deeb65"
+    },
+    {
+      "path": "public/assets/portraits/teachers/qamar.png",
+      "sha256": "4c7b4f419534057a619b93b2975c0d0ea9627ad105ffc2d4620b452aca9233e0"
+    },
+    {
+      "path": "public/assets/portraits/teachers/rafiq.png",
+      "sha256": "b97c79c8e773925c32d5dda0cacb5caf43b7012b4792f0cd7d6ddf55ef6bd4ad"
+    },
+    {
+      "path": "public/assets/portraits/teachers/safiya.png",
+      "sha256": "084e03416df87491193db25dcbb72be91cca13ece4f76de8c7b3a512a95568c9"
+    },
+    {
+      "path": "public/assets/portraits/teachers/sinbad.png",
+      "sha256": "bcb58fd697e730ffed3f8f100c5b0b1c1005fb920300ee30e1fb3901afc320a2"
+    },
+    {
+      "path": "public/assets/portraits/teachers/sultan_modal.png",
+      "sha256": "b370bf793be8c6527ec6f62aba2fc646e74da4c0138c8d22ca06c7fb9b0143be"
+    },
+    {
+      "path": "public/assets/props/mentor_nuri_v121.png",
+      "sha256": "3144ed20bba114196d8c23f3d548842729b9d1db65320094b20911d7b8969e28"
+    },
+    {
+      "path": "public/assets/props/mentor_rafiq_v121.png",
+      "sha256": "2afaed5847ed5bf31e82cb8b1510ebafccff2272846f69f5898b5adfba78bcdd"
+    },
+    {
+      "path": "public/assets/props/mentor_safiya_v121.png",
+      "sha256": "430b40d39718b927a12ee10a3e17bce3caf8c774838015330e7e3325ec90b2a6"
+    },
+    {
+      "path": "public/assets/props/sultan_guard.png",
+      "sha256": "8d0b0873f920c6c0958aec038f56214e47777f36de6d220962a9a6626247c71c"
+    },
+    {
+      "path": "public/assets/select/hover/leila_dunes.png",
+      "sha256": "e5d5bfcca372f33f3d61816702d62877918db810bfdbddcff727e30aa7107fec"
+    },
+    {
+      "path": "public/assets/select/hover/sinbad.png",
+      "sha256": "f1c8685e8829a858469909bda39e7cc731ae759bd921f0dc3239381d0d36e8ee"
+    },
+    {
+      "path": "public/assets/select/leila_dunes.png",
+      "sha256": "300c095e12cd64b063a6146fae1f409180b7b5277b64cec1af8107ee43000231"
+    },
+    {
+      "path": "public/assets/select/sinbad.png",
+      "sha256": "3e53d0167b14f9e306768bd094a94f2b9571a51dcb7ef27b91bf23ef33ef6fac"
+    },
+    {
+      "path": "public/assets/sprites/ambient/bird_sheet.png",
+      "sha256": "3c223b4a3bdc58956fa4e588009d66301ded7e0962d6caa9bc962c9e60bec997"
+    },
+    {
+      "path": "public/assets/sprites/ambient/camel_sheet.png",
+      "sha256": "0e49e70108a8ea92a27b9a39341046532fd2b96d50983fe66933fe4907900ef3"
+    },
+    {
+      "path": "public/assets/sprites/ambient/elephant_sheet.png",
+      "sha256": "0f3f72421e323ad71cc074cac0a559e0d1657a715e5e32dce3b0d014176002ce"
+    },
+    {
+      "path": "public/assets/sprites/heroes/leila_dunes/sheet.png",
+      "sha256": "444ea2c2e7df4041f4b335dd9256e8ef730af6646f836ea9859394bd74d258b5"
+    },
+    {
+      "path": "public/assets/sprites/heroes/sinbad/sheet.png",
+      "sha256": "9f9ec1b434d27211afc928c5240aaddd46932afaf9294f72bd14d95241f4d1a6"
+    },
+    {
+      "path": "public/assets/sprites/teachers/basim.png",
+      "sha256": "cd5d8bb2951ca2e5c8910fc36673aad7b1bd5f3721c9b4fdaa02d14424bf0328"
+    },
+    {
+      "path": "public/assets/sprites/teachers/dalia.png",
+      "sha256": "d6f9a51b01b6470299d521d2c8c684ba26c8ae3842321e7e642082af7a513ff6"
+    },
+    {
+      "path": "public/assets/sprites/teachers/farid.png",
+      "sha256": "db31fe8c76e20d32c1b31f833d4139792a36edc7b8b32fe0083e3c63df5b9db7"
+    },
+    {
+      "path": "public/assets/sprites/teachers/idris.png",
+      "sha256": "a039280a8a7183d4f0caa0c4efc15409be7d979e925f15552938d49d92bfa73a"
+    },
+    {
+      "path": "public/assets/sprites/teachers/layla_story1.png",
+      "sha256": "2dc6998fcf26802f76589903a0c00cc28681a6b5843d0cff7099b7a168ff58c5"
+    },
+    {
+      "path": "public/assets/sprites/teachers/mira.png",
+      "sha256": "c75728d8476bd8898ce782a765896432957bd39d52850503daee3f7cda1c5732"
+    },
+    {
+      "path": "public/assets/sprites/teachers/nuri.png",
+      "sha256": "89096974ca23e261ee029fb752f7904ccc8fc8548f9d3b152a0d5d49e425a96b"
+    },
+    {
+      "path": "public/assets/sprites/teachers/qamar.png",
+      "sha256": "109529a6a123f3a51f1e69537dbcd2f62509ee6f319689725f480bca3ac2b198"
+    },
+    {
+      "path": "public/assets/sprites/teachers/rafiq.png",
+      "sha256": "5cc0534adef0848d557f872407acdd1829cb8b1a45b5f2d4245617757333b257"
+    },
+    {
+      "path": "public/assets/sprites/teachers/safiya.png",
+      "sha256": "bc6e25b94e02ea54038ee6366085ed6971c713aba4af132ecb2eb6b4ce9f3fad"
+    },
+    {
+      "path": "public/assets/sprites/teachers/sinbad.png",
+      "sha256": "949addc1af8c75f1dc67f52f3b65521712f54a98cbb1bca21dab232e0c0df8f3"
+    },
+    {
+      "path": "public/assets/story1/story1_edge_palm_cluster.png",
+      "sha256": "c3fe6ad133d8501750d934424455fc49e93f9f8961a26fd855874c0cb592522a"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_00_start.png",
+      "sha256": "922016da875d9e37edfd5d3f0b95224d488278127bb94004ddb27228fe4d2267"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_01_boat_foreground.png",
+      "sha256": "67b796367bcc173cb9951fa84edaf0d98460a3300c8651355bf14e10fb417ea4"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_01_empty.png",
+      "sha256": "2b21acc4c6d3ad9f2a94efd33858365460dc34d77466638f3700104ec9bc3915"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_02_red_training_stall.png",
+      "sha256": "0efb620a213c480b0f43dd2ad84fb456054d6f1c314359bda437bdb7749c20b1"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_03_spread_shop.png",
+      "sha256": "f76461275515e1fc79adc3305fcce0c1510999fc6f5a7a2401c648141d8afc98"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_04_normalization_canopy.png",
+      "sha256": "a46674b56ca37ffe510df87f55bc2d7f661e99078de5d183c92b0954d64b9b7d"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_05_correlation_gate.png",
+      "sha256": "3b6928e93a051a90c335f8a78150934da749ddd2a2257367df5eb4df2c36f728"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_06_gene_heatmap_stall.png",
+      "sha256": "4b6965f89402dd4ed3ea3495831e6fc0a8673f9f5ed87f038dd88f41bf1ce010"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_07_umap_market.png",
+      "sha256": "e436e403d93920b0a9cbac9ef440b6df6bdb32cda371c60fcd57e8fb573ac7f7"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_08_pca_evidence_hall.png",
+      "sha256": "0e55f8598ae601278c2237472a2e38671f7f58a8cfd4fde1cba6f97caa388c45"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_09_final_promenade.png",
+      "sha256": "71e6e09c32f511b44cd9ee618e6325c0c0e36562cc8f53b071eb6623c6fcb704"
+    },
+    {
+      "path": "public/assets/story1/story1_panel_10_grand_hall.png",
+      "sha256": "e68c006b98dfc0c4ee68e5610c01803a90a96afd10e869d0a569e71e188d3678"
+    },
+    {
+      "path": "public/assets/story1/sultan_audience.png",
+      "sha256": "03b0f2193a3c71d40f0e82abf45e8caaef14d029741c60c049cc1bdc66952f37"
+    },
+    {
+      "path": "public/assets/story1/sultan_audience_banner.png",
+      "sha256": "562c949c894d8c0da4d725be785b77a4da75859d76db84c828a09282e4393845"
+    },
+    {
+      "path": "public/assets/story1_intro/leila_intro_portrait.png",
+      "sha256": "99e0fd55ec1de2b446d0483837e4507220d659c119c451ef9887463e12635606"
+    },
+    {
+      "path": "public/assets/story1_intro/sinbad_intro_portrait.png",
+      "sha256": "3e93f7d51c3b381db77fbe3edb6d54965877ed39e7d00e31d9a716f746c16d6c"
+    },
+    {
+      "path": "public/assets/story1_intro/story1_intro_scene1.png",
+      "sha256": "2f6d15123cdf4528b3db079d4381535a3f9971299923b535ea31f84c7c143d03"
+    },
+    {
+      "path": "public/assets/story1_intro/story1_intro_scene2.png",
+      "sha256": "430cd38f3d64fec3dd022b2d34de32563c098d9fece0b251dd478da483e0bf3d"
+    }
+  ],
+  "curriculumSha256": "eaee972771edcda0de2ee1177799e8bc2bf6e9cdb5676e8265d945263d953770",
+  "lessonIds": [
+    "rafiq_start",
+    "lina_central_tendency",
+    "omar_outliers",
+    "idris_standard_deviation",
+    "safiya_normalization",
+    "nuri_correlation_heatmap",
+    "nuri_gene_heatmap",
+    "safiya_clustering",
+    "idris_pca",
+    "mira_final",
+    "sultan_finale"
+  ],
+  "quizQuestions": 41,
+  "preSurveyQuestions": 12,
+  "postSurveyQuestions": 23,
+  "miniGameLessonIds": [
+    "lina_central_tendency",
+    "omar_outliers",
+    "idris_standard_deviation",
+    "safiya_normalization",
+    "nuri_correlation_heatmap",
+    "nuri_gene_heatmap"
+  ],
+  "adaptations": [
+    "Original renderer and stylesheet retained for the standalone Story 1 edition.",
+    "Production authentication, operations polling and cloud persistence removed.",
+    "Local browser progress, answer records, export and reset added.",
+    "Required pre/post surveys fail closed; completion requires all original quiz questions.",
+    "Only Story 1 content modules, two heroes, and referenced media copied.",
+    "Survey source URLs and certificate enrollment link removed.",
+    "Canonical English presentation, system fonts only.",
+    "Media metadata normalized; rendered pixels/audio frames are not re-encoded.",
+    "No claim of exact evaluated intervention version without owner comparison.",
+    "2026-11-21: source quiz indices replaced by salted client-side SHA-256 fingerprints; original plain-answer source baselines remain identified in sourceFiles. This does not provide trusted grading."
+  ],
+  "enginePatches": [
+    "authEnabled",
+    "authLoggedIn",
+    "authAllowedStoryIds",
+    "authStoryAllowed",
+    "unlockStoryFromCard",
+    "OPS_STATUS_URL",
+    "TEAM_MESSAGE_READ_PREFIX",
+    "loadOpsStatus",
+    "ensureOpsStatusLoaded",
+    "initTeamMailbox",
+    "renderTeamMailboxButton",
+    "storyOperationalLock",
+    "currentLocalProgressOwner",
+    "localProgressOwnerKey",
+    "LOCAL_STORY_PROGRESS_PREFIX",
+    "LOCAL_STORY_PROGRESS_LEGACY_PREFIXES",
+    "loadLocalStoryProgress",
+    "saveLocalStoryProgressSnapshot",
+    "savedStoryProgressStatus",
+    "hydrateServerStoryProgressForMenu",
+    "postSurveyCompleteOrUnavailable",
+    "maybeRefreshSessionAfterAutoUnlock",
+    "saveProgressEvent",
+    "applyResumeState",
+    "activeCertificateCta",
+    "loadCaseProgress",
+    "saveCaseProgress",
+    "CASE_PROGRESS_PREFIX",
+    "CASE_PROGRESS_LEGACY_PREFIXES",
+    "setStoryReviewMode guard",
+    "showStoryWinScreen guard",
+    "startGame guard",
+    "STORY_MENU_META filter",
+    "MUSIC_TRACKS filter",
+    "MUSIC_BY_STORY_ID filter",
+    "HERO_WALK_INFO filter",
+    "HERO_MENU_ORDER",
+    "buildTeacherCinematic content filter",
+    "getRichScaffoldDeck content filter",
+    "quizAnswerIndex",
+    "OMICS_QUIZ_HASH client verifier"
+  ],
+  "surveyPatches": [
+    "authToken",
+    "authEmail",
+    "sessionInfo",
+    "hasAuth",
+    "ownerKey",
+    "localProfile",
+    "saveLocalProfile",
+    "currentDevice",
+    "participantMetadata",
+    "handleInvalidSession",
+    "sessionMessage",
+    "isLocalComplete",
+    "markLocalComplete",
+    "getStatus",
+    "submitSurvey",
+    "requirePreSurveyBeforeStart",
+    "requirePostSurveyBeforeFinish"
+  ],
+  "warnings": [
+    "Dropped unused missing optional art field: assets/scene_art/teachers/sinbad.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/sinbad.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/sinbad.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/sinbad.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/rafiq.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/rafiq.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/rafiq.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/rafiq.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/safiya.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/safiya.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/safiya.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/safiya.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/nuri.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/nuri.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/nuri.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/nuri.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/qamar.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/qamar.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/qamar.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/qamar.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/layla.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/layla.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/layla.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/layla.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/idris.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/idris.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/idris.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/idris.png",
+    "Dropped unused missing optional art field: assets/scene_art/teachers/mira.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_shop_overlays/mira.png",
+    "Dropped unused missing optional art field: assets/scene_art/teacher_cutouts_clean/mira.png",
+    "Dropped unused missing optional art field: assets/scene_art/shop_overlays/mira.png"
+  ],
+  "originalCurriculumSha256": "eadd1cc939ec395c2108227836fd3a86d1facc5b264633af2b7d772db231a23b",
+  "quizAnswerHardening": {
+    "date": "2026-11-21",
+    "algorithm": "SHA-256(salt + NUL + exact prompt + NUL + exact correct choice)",
+    "indexCount": 41,
+    "additionalConceptCount": 10,
+    "purpose": "Hide literal numeric answer indices from casual source browsing; not secure grading or authentication",
+    "sourceFilesAreBaseline": true,
+    "currentFileHashes": {
+      "public/content/shared/concepts.js": "58b8bb1649358d75ce1fbbb17c88961029eb2fa945c43e4894627e73bc6b593d",
+      "public/content/stories/statistics-visualization/lessons.js": "34f128939fc46d5545f89b3df091758fe118bfb9f3d2cc9e192725c7cfba2eca",
+      "public/app/engine/game.js": "4e79518d5aacaae519d610737ee639151d3d23ad94f8ba79f5bc066d8b34a4c9",
+      "public/app/engine/quizHash.js": "90246e7e4370d6450809aa2d79549ded8bde888898c196c7914678bb3bb031c0"
+    }
+  }
+}

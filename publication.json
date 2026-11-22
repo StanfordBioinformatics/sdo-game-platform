@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/StanfordBioinformatics/sdo-game-platform",
+  "version": "0.3.0-rc.1",
+  "authors": [
+    {
+      "name": "Stanford Deep Data Research Center"
+    }
+  ],
+  "copyrightHolder": "Stanford Deep Data Research Center",
+  "codeLicense": "MIT",
+  "mediaLicense": "",
+  "approvals": {
+    "authorsApproved": false,
+    "codeLicenseApproved": false,
+    "mediaLicenseApproved": false,
+    "privacyReviewApproved": false
+  },
+  "note": "Private review only: MIT software license selected and project author attributed. Team reports Mozart AI music generated before 2026-06-20; it qualifies by date as Vested Output under Section 6.1 of the 2026-06-23 Mozart AI terms, subject to confirmation from the service's generation records. Commercial-use rights do not automatically grant downstream reuse or sublicensing. Institutional copyright authority, media reuse, sound effects, privacy and branding remain pending. See MEDIA-LICENSE.md and MEDIA-CREDITS.md."
+}

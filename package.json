@@ -1,0 +1,19 @@
+{
+  "name": "sdo-game-platform",
+  "version": "0.3.0-rc.1",
+  "private": true,
+  "description": "Original SDO Story 1 UI with local browser storage, images, animations and audio.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/verify.mjs",
+    "audit:release": "node scripts/audit.mjs",
+    "refresh-manifest": "node scripts/refresh-manifest.mjs",
+    "pack:release": "node scripts/package.mjs"
+  }
+}

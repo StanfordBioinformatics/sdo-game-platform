@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Editing lessons, quizzes and stories</title><style>body{font:17px/1.65 system-ui,sans-serif;max-width:940px;padding:28px;margin:auto;color:#172554;background:#fff}nav{font-size:13px;display:flex;flex-wrap:wrap;gap:12px;border-bottom:1px solid #cbd5e1;padding-bottom:18px}a{color:#1d4ed8}h1{line-height:1.2}pre{background:#f1f5f9;padding:16px;overflow:auto}code{font-size:14px}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #cbd5e1}p{max-width:85ch}</style><nav><a href="index.html">SDO Game Platform</a> <a href="quick-start.html">Quick start</a> <a href="learner-guide.html">Learner guide</a> <a href="architecture.html">Architecture and source boundaries</a> <a href="authoring.html">Editing lessons, quizzes and stories</a> <a href="assets.html">Images, sprites and music</a> <a href="storage.html">Surveys and local saving</a> <a href="security.html">Privacy and security boundaries</a> <a href="cloud-hosting.html">Optional cloud hosting</a> <a href="reviewer-guide.html">Reviewer and tester checklist</a> <a href="paper-alignment.html">Research alignment</a> <a href="publication.html">Private repository and public release</a> <a href="testing.html">Testing and known limits</a></nav><main><h1>Editing lessons, quizzes and stories</h1>
+<h2>Main editing locations</h2>
+<p>The example story is in <code>public/content/stories/statistics-visualization/</code>:</p>
+<ul>
+<li><code>story.js</code>: scene geometry, walking lanes, actor positions, route, gates, lesson order, introductory dialogue and finale.</li>
+<li><code>lessons.js</code>: lesson identifiers, overview/scaffold text, key points, quiz prompts, choices, answer index and hints.</li>
+<li><code>life-examples.js</code>: teaching poster paths, summaries and notes.</li>
+<li><code>minigames.js</code>: Story 1 overrides for the original interactive checks.</li>
+<li><code>npcs.js</code>: teacher names, roles, portraits and sprite references.</li>
+</ul>
+<p>Hero records are in <code>public/content/heroes/story1.js</code>. Shared Story 1 mini-games are in <code>public/content/shared/mini-games.js</code>. The original override precedence is preserved: Story 1 override first, shared definition second.</p>
+<h2>Important inherited structure</h2>
+<p>Not all displayed teaching content lived in the original lessons file. The original <code>getRichScaffoldDeck</code>, teacher cinematic presets, interactive visualizations, and later Story 1 polish code remain inside <code>public/app/engine/game.js</code>. Mini-check answer rules also live in <code>miniCheckAnswersStandalone.js</code>. To change a teaching concept consistently, inspect those locations as well as the lesson record. This release documents that legacy boundary rather than claiming every string was newly modularized.</p>
+<h2>Questions</h2>
+<p>Quiz answer indices are zero-based. Keep prompts, choices, correct index and hints consistent. All questions must be correctly answered for their lesson. The Grand Hall remains the source-defined final lesson, <code>sultan_finale</code>. Do not reorder or remove identifiers without updating route references and tests.</p>
+<h2>Adaptation workflow</h2>
+<p>Work on a branch or a new copy. Change one small module, run <code>npm run check</code>, play the affected lesson, then regenerate the manifest after review. The content-projection regression test intentionally fails after lesson/questionnaire edits: update <code>provenance.json</code> to record the new adaptation and its content hash only after confirming the edit. Never change hashes just to conceal an unexplained failure.</p>
+<h2>Additional stories</h2>
+<p>The original manifest pattern supports adding content modules. The included local storage adapter deliberately restricts itself to the included Story 1. Supporting another story also requires updating local state/validation, prerequisites, media inventory, route selection and regression/browser tests. Editing only the menu is not enough.</p>
+<p>This reference stores and grades locally; a researcher building a hosted assessment needs independent server-side grading and authorization.</p>
+</main></html>
